@@ -3380,7 +3380,7 @@
     }
 
     // --- Direct Email Endpoint & Shared Formatting Helpers ---
-    const DARE_FORMSUBMIT_URL = 'https://formsubmit.co/ajax/dareadoptions@gmail.com';
+    const DARE_FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbx8uBRXi4VzpX_zFH_nA1e2bHV-V6rEVhWT6CCCNPg5yyevrodgSdXPPz7ZYlwnOyINOg/exec';
     let lastFormattedContactText = '';
     let lastContactSubject = '';
     let lastFormattedAdoptText = '';
@@ -3466,29 +3466,40 @@
       const feedback = document.getElementById('contactFeedback');
       feedback.classList.add('hidden');
 
+      const contactSections = [
+        {
+          title: 'CONTACT INQUIRY DETAILS',
+          rows: [
+            ['Name', name],
+            ['Phone Number', phone],
+            ['Email', email],
+            ['Inquiry Subject', subject],
+            ['Message', message]
+          ]
+        }
+      ];
+
       try {
-        const response = await fetch(DARE_FORMSUBMIT_URL, {
+        const response = await fetch(DARE_FORM_ENDPOINT, {
           method: 'POST',
+          redirect: 'follow',
           headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
+            'Content-Type': 'text/plain;charset=utf-8'
           },
           body: JSON.stringify({
-            _subject: lastContactSubject,
-            _replyto: email,
-            _template: 'table',
-            _captcha: 'false',
-            'Name': name,
-            'Phone Number': phone,
-            'Email': email,
-            'Inquiry Subject': subject,
-            'Message': message
+            formType: 'contact',
+            subject: lastContactSubject,
+            applicantName: name,
+            replyTo: email,
+            honey: '',
+            sections: contactSections,
+            plainText: lastFormattedContactText
           })
         });
 
         const data = await response.json().catch(() => ({}));
-        if (!response.ok || !(data.success === 'true' || data.success === true)) {
-          throw new Error(data.message || 'Direct email service unavailable');
+        if (!response.ok || !data.ok) {
+          throw new Error(data.error || 'Direct email service unavailable');
         }
 
         feedback.className = 'mt-4 p-4 rounded-xl bg-teal-50 border border-teal-200 text-teal-900 text-xs font-medium text-center space-y-2';
@@ -3659,24 +3670,15 @@
 
       lastAdoptSubject = `New Adoption Application - ${applicantName}${petName ? ' (' + petName + ')' : ''} - D.A.R.E.`;
 
-      const payload = {
-        _subject: lastAdoptSubject,
-        _replyto: applicantEmail,
-        _template: 'table',
-        _captcha: 'false'
-      };
-
       const textLines = [
         '==================================================',
         'D.A.R.E. ANIMAL RESCUE — PET ADOPTION APPLICATION',
         '=================================================='
       ];
 
-      sections.forEach((section, idx) => {
-        payload[`--- SECTION ${idx + 1} ---`] = section.title.replace(/^SECTION \d+:\s*/, '');
+      sections.forEach((section) => {
         textLines.push('', `[${section.title}]`);
         section.rows.forEach(([label, value]) => {
-          payload[label] = value;
           textLines.push(`${label}: ${value}`);
         });
       });
@@ -3687,18 +3689,26 @@
       feedback.classList.add('hidden');
 
       try {
-        const response = await fetch(DARE_FORMSUBMIT_URL, {
+        const response = await fetch(DARE_FORM_ENDPOINT, {
           method: 'POST',
+          redirect: 'follow',
           headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
+            'Content-Type': 'text/plain;charset=utf-8'
           },
-          body: JSON.stringify(payload)
+          body: JSON.stringify({
+            formType: 'adoption',
+            subject: lastAdoptSubject,
+            applicantName: applicantName,
+            replyTo: applicantEmail,
+            honey: '',
+            sections: sections,
+            plainText: lastFormattedAdoptText
+          })
         });
 
         const data = await response.json().catch(() => ({}));
-        if (!response.ok || !(data.success === 'true' || data.success === true)) {
-          throw new Error(data.message || 'Direct email service unavailable');
+        if (!response.ok || !data.ok) {
+          throw new Error(data.error || 'Direct email service unavailable');
         }
 
         feedback.className = 'mt-4 p-5 rounded-xl bg-teal-50 border border-teal-200 text-teal-950 text-xs font-medium text-center space-y-3';
