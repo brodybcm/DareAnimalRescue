@@ -818,26 +818,27 @@
               <h4 class="text-2xl font-black text-slate-900 mb-2">Send Us a Direct Message</h4>
               <p class="text-xs text-slate-500 mb-6">Our volunteer team typically responds within 24 to 48 business hours.</p>
 
-              <form id="contactForm" onsubmit="handleContactSubmit(event)" class="space-y-4">
+              <form id="contactForm" onsubmit="handleContactSubmit(event)" autocomplete="on" class="space-y-4">
+                <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label for="contactName" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Your Full Name *</label>
-                    <input type="text" id="contactName" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Jane Doe" />
+                    <input type="text" id="contactName" name="contact_name" autocomplete="name" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Jane Doe" />
                   </div>
                   <div>
                     <label for="contactPhone" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Phone Number *</label>
-                    <input type="tel" id="contactPhone" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="(229) 000-0000" />
+                    <input type="tel" id="contactPhone" name="contact_phone" autocomplete="tel" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="(229) 000-0000" />
                   </div>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label for="contactEmail" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Email Address *</label>
-                    <input type="email" id="contactEmail" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="jane@example.com" />
+                    <input type="email" id="contactEmail" name="contact_email" autocomplete="email" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="jane@example.com" />
                   </div>
                   <div>
                     <label for="contactSubject" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Inquiry Subject *</label>
-                    <select id="contactSubject" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white">
+                    <select id="contactSubject" name="contact_subject" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white">
                       <option value="Adoption Inquiry">Adopting an Available Pet</option>
                       <option value="Senior Sanctuary Sponsorship">Sponsoring a Senior Resident / Donation</option>
                       <option value="Community Outreach">Community Outreach &amp; Education</option>
@@ -848,10 +849,10 @@
 
                 <div>
                   <label for="contactMessage" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Your Message *</label>
-                  <textarea id="contactMessage" rows="5" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="How can we assist you today?"></textarea>
+                  <textarea id="contactMessage" name="contact_message" rows="5" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="How can we assist you today?"></textarea>
                 </div>
 
-                <button type="submit" class="w-full py-4 rounded-full bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-sm uppercase tracking-wider shadow-md hover:shadow-cyan-500/20 transition-all">
+                <button type="submit" id="contactSubmitBtn" class="w-full py-4 rounded-full bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-sm uppercase tracking-wider shadow-md hover:shadow-cyan-500/20 transition-all cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">
                   Send Message to D.A.R.E.
                 </button>
               </form>
@@ -1081,7 +1082,8 @@
           </div>
         </div>
 
-        <form id="adoptForm" onsubmit="handleAdoptSubmit(event)" class="space-y-6 text-xs sm:text-sm">
+        <form id="adoptForm" onsubmit="handleAdoptSubmit(event)" autocomplete="off" class="space-y-6 text-xs sm:text-sm">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
           
           <!-- Section 1: Pet of Interest & Preferences -->
           <div>
@@ -1091,7 +1093,7 @@
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div class="sm:col-span-1">
                 <label class="block font-semibold text-slate-700 mb-1">Name of Specific Pet (if seen)</label>
-                <input type="text" name="adopt_pet_name" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Barnaby, Copper, or Any" />
+                <input type="text" name="adopt_pet_name" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Lexi, Piper, Buddy, or Any" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Pet Type Preference *</label>
@@ -1125,7 +1127,7 @@
                 </select>
                 <div id="adopt_reason_other_wrap" class="mt-2">
                   <label class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input type="text" name="adopt_reason_other" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  <input type="text" name="adopt_reason_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
                 </div>
               </div>
               <div>
@@ -1149,32 +1151,33 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Full Legal Name *</label>
-                <input type="text" name="adopt_name" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Jane Doe" />
+                <input type="text" name="adopt_name" autocomplete="name" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Jane Doe" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Date of Birth &amp; Age *</label>
-                <input type="text" name="adopt_age_dob" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="MM/DD/YYYY" />
+                <input type="text" name="adopt_age_dob" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="MM/DD/YYYY" />
                 <p class="text-[11px] text-slate-500 mt-1">Valid government-issued photo ID required at trial/finalization.</p>
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Phone Number *</label>
-                <input type="tel" name="adopt_phone" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="(229) 000-0000" />
+                <input type="tel" name="adopt_phone" autocomplete="tel" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="(229) 000-0000" />
               </div>
               <div class="lg:col-span-2">
                 <label class="block font-semibold text-slate-700 mb-1">Email Address *</label>
-                <input type="email" name="adopt_email" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="jane@example.com" />
+                <input type="email" name="adopt_email" autocomplete="email" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="jane@example.com" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Years/Months at Current Address *</label>
-                <input type="text" name="adopt_residence_duration" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 3 years" />
+                <label class="block font-semibold text-slate-700 mb-1">How Long at Current Address *</label>
+                <input type="text" name="adopt_residence_duration" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 3 years, 6 months" />
               </div>
               <div class="sm:col-span-2 lg:col-span-3">
                 <label class="block font-semibold text-slate-700 mb-1">Physical Residential Address *</label>
-                <input type="text" name="adopt_address" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Street Address, City, State, Zip" />
+                <input type="text" name="adopt_address" autocomplete="street-address" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Street Address, City, State, Zip" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Living Situation *</label>
                 <select name="adopt_household_type" id="adopt_household_type" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                  <option value="" disabled selected>-- Select Living Situation --</option>
                   <option value="Live Alone">Live Alone</option>
                   <option value="Live with Spouse / Partner">Live with Spouse / Partner</option>
                   <option value="Live with Parents / Family">Live with Parents / Family</option>
@@ -1182,16 +1185,16 @@
                 </select>
                 <div id="adopt_household_type_other_wrap" class="mt-2">
                   <label class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input type="text" name="adopt_household_type_other" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  <input type="text" name="adopt_household_type_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
                 </div>
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Number of Adults in Home *</label>
-                <input type="text" name="adopt_adults_count" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 2 adults" />
+                <input type="text" name="adopt_adults_count" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 2 adults" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Children in Home &amp; Ages (if any)</label>
-                <input type="text" name="adopt_children" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. None, or Ages 8 and 11" />
+                <input type="text" name="adopt_children" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. None, or Ages 8 and 11" />
                 <div class="mt-1.5 p-2.5 rounded-lg bg-teal-50/70 border border-teal-200 text-[11px] text-dareTeal-900 leading-snug space-y-1">
                   <p><strong>Age-Appropriate Matching for Children:</strong> We carefully match the right pet for families with children. For safety reasons, D.A.R.E. does not adopt dogs weighing under 6 lbs or puppies under 6 months old to families with children under 6 years old.</p>
                   <p class="text-slate-600">Toy and small breeds (Chihuahuas, Yorkies, Shih Tzus, etc.) require children in the home to be 8–10+ years old.</p>
@@ -1214,7 +1217,7 @@
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Prior Rescue/Shelter Adoption?</label>
-                <input type="text" name="adopt_prior_adoption" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="No, or Name of Rescue/Shelter" />
+                <input type="text" name="adopt_prior_adoption" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="No, or Name of Rescue/Shelter" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Agree to Home Visit (In-Person/Virtual)? *</label>
@@ -1243,7 +1246,7 @@
                 </select>
                 <div id="adopt_home_type_other_wrap" class="mt-2">
                   <label class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input type="text" name="adopt_home_type_other" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  <input type="text" name="adopt_home_type_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
                 </div>
               </div>
               <div>
@@ -1256,12 +1259,12 @@
                 </select>
                 <div id="adopt_own_rent_other_wrap" class="mt-2">
                   <label class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input type="text" name="adopt_own_rent_other" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  <input type="text" name="adopt_own_rent_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
                 </div>
               </div>
               <div class="sm:col-span-2">
                 <label class="block font-semibold text-slate-700 mb-1">Landlord Name, Phone &amp; Pet Policy (If Renting)</label>
-                <input type="text" name="adopt_landlord" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Landlord name, phone, deposit status &amp; any breed/weight limits" />
+                <input type="text" name="adopt_landlord" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Landlord name, phone, deposit status &amp; any breed/weight limits" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Yard Fence Status</label>
@@ -1274,14 +1277,14 @@
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Fence Type &amp; Height (if fenced)</label>
-                <input type="text" name="adopt_fence" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 6ft Privacy Wood, Chain link" />
+                <input type="text" name="adopt_fence" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 6ft Privacy Wood, Chain link" />
               </div>
               <div class="sm:col-span-3 p-3.5 rounded-xl bg-teal-50 border border-teal-200 text-teal-950 text-xs leading-relaxed">
                 <strong>Fencing &amp; Living Note:</strong> For pet safety, D.A.R.E. does not place dogs in homes utilizing electric, underground, or invisible shock fencing. All pets are companion family members and must live inside the home. Most dogs will require a fenced-in yard for their safety. Although dogs are required to be house pets, they still need plenty of outside time for potty, play &amp; exercise.
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Hours Pet Alone Daily *</label>
-                <input type="text" name="adopt_hours_alone" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 4-6 hours" />
+                <input type="text" name="adopt_hours_alone" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 4-6 hours" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Where Kept When Home Alone? *</label>
@@ -1295,25 +1298,25 @@
                 </select>
                 <div id="adopt_day_location_other_wrap" class="mt-2">
                   <label class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input type="text" name="adopt_day_location_other" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  <input type="text" name="adopt_day_location_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
                 </div>
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Where Will Pet Sleep at Night? *</label>
-                <input type="text" name="adopt_night_location" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. In bedroom with family, Crate, Dog bed" />
+                <input type="text" name="adopt_night_location" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. In bedroom with family, Crate, Dog bed" />
               </div>
               <div class="sm:col-span-3">
                 <label class="block font-semibold text-slate-700 mb-1">Daily Quality Time &amp; Exercise Commitment</label>
-                <input type="text" name="adopt_quality_time" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="How many hours of daily companionship, exercise, leash walks, and play will you provide?" />
+                <input type="text" name="adopt_quality_time" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="How many hours of daily companionship, exercise, leash walks, and play will you provide?" />
               </div>
               <div class="sm:col-span-3">
                 <label class="block font-semibold text-slate-700 mb-1">Plan if You Ever Move to a Residence with Pet Restrictions</label>
-                <input type="text" name="adopt_move_plan" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. I only choose pet-friendly housing; pet stays with me for life" />
+                <input type="text" name="adopt_move_plan" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. I only choose pet-friendly housing; pet stays with me for life" />
               </div>
               <div class="sm:col-span-3 grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">For Dog Applicants: Daily Exercise Routine</label>
-                  <input type="text" name="adopt_dog_exercise_plan" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 2-3 daily neighborhood leash walks, fetch in yard (or N/A)" />
+                  <input type="text" name="adopt_dog_exercise_plan" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 2-3 daily neighborhood leash walks, fetch in yard (or N/A)" />
                 </div>
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">For Cat Applicants: Strictly Indoor &amp; Declaw Policy</label>
@@ -1339,23 +1342,23 @@
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">Secondary Caregiver Full Name</label>
-                  <input type="text" name="adopt_caregiver_name" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Full name of backup caregiver" />
+                  <input type="text" name="adopt_caregiver_name" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Full name of backup caregiver" />
                 </div>
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">Caregiver Phone Number</label>
-                  <input type="tel" name="adopt_caregiver_phone" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="(229) 000-0000" />
+                  <input type="tel" name="adopt_caregiver_phone" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="(229) 000-0000" />
                 </div>
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">Relationship to Applicant</label>
-                  <input type="text" name="adopt_caregiver_rel" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="e.g. Parent, Sibling, Trusted Friend" />
+                  <input type="text" name="adopt_caregiver_rel" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="e.g. Parent, Sibling, Trusted Friend" />
                 </div>
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">Caregiver Physical Address &amp; Email</label>
-                  <input type="text" name="adopt_caregiver_address" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Physical Address, City, State, Email" />
+                  <input type="text" name="adopt_caregiver_address" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Physical Address, City, State, Email" />
                 </div>
                 <div class="sm:col-span-2">
                   <label class="block font-semibold text-slate-700 mb-1">Vacation &amp; Travel Arrangements</label>
-                  <input type="text" name="adopt_vacation_care" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Who will care for this pet when you travel, go on vacation, or in an emergency? (e.g. Secondary caregiver, pet sitter, boarding clinic)" />
+                  <input type="text" name="adopt_vacation_care" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Who will care for this pet when you travel, go on vacation, or in an emergency? (e.g. Secondary caregiver, pet sitter, boarding clinic)" />
                 </div>
                 <div class="sm:col-span-2">
                   <label class="flex items-start gap-2 text-xs text-slate-700 font-medium">
@@ -1374,19 +1377,19 @@
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">1. How close do they live to you?</label>
-                  <input type="text" name="adopt_caregiver_distance" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="e.g. 10 minutes away, Same town" />
+                  <input type="text" name="adopt_caregiver_distance" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="e.g. 10 minutes away, Same town" />
                 </div>
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">2. How often do they interact with your pet/pets?</label>
-                  <input type="text" name="adopt_caregiver_interaction" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="e.g. Weekly visits, Frequently" />
+                  <input type="text" name="adopt_caregiver_interaction" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="e.g. Weekly visits, Frequently" />
                 </div>
                 <div class="sm:col-span-2">
                   <label class="block font-semibold text-slate-700 mb-1">3. Has your secondary caregiver fully agreed to take full-term custody of your pet if you are sent away for work or a medical emergency, or are they just an emergency contact?</label>
-                  <input type="text" name="adopt_caregiver_full_custody" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Please explain their level of commitment" />
+                  <input type="text" name="adopt_caregiver_full_custody" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Please explain their level of commitment" />
                 </div>
                 <div class="sm:col-span-2">
                   <label class="block font-semibold text-slate-700 mb-1">4. If your secondary caregiver's housing situation changes and they can no longer be your back-up, what is your next plan of action to keep your pet safe?</label>
-                  <input type="text" name="adopt_caregiver_backup_plan" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain your backup plan if your secondary caregiver is unavailable" />
+                  <input type="text" name="adopt_caregiver_backup_plan" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain your backup plan if your secondary caregiver is unavailable" />
                 </div>
               </div>
             </div>
@@ -1403,11 +1406,11 @@
                 </div>
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">2. If you get stuck at work late, called into an unexpected mandatory meeting, or have to travel for a few days on short notice, who is the specific person you will call to step in and care for your pet? *</label>
-                  <input type="text" name="adopt_short_notice_person" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Name and relationship of the specific person you will call" />
+                  <input type="text" name="adopt_short_notice_person" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Name and relationship of the specific person you will call" />
                 </div>
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">3. Have you looked into the cost and availability of local dog walkers, pet sitters, or boarding facilities nearby? Do you have room in your budget for these services if needed?</label>
-                  <input type="text" name="adopt_pet_services_budget" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Yes / Explain local options and budget readiness" />
+                  <input type="text" name="adopt_pet_services_budget" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Yes / Explain local options and budget readiness" />
                 </div>
               </div>
             </div>
@@ -1424,11 +1427,11 @@
                 </div>
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">2. Are you familiar with breed bans or size restrictions common in rental housing or community associations? If you have to move, how will you handle finding a pet-friendly home?</label>
-                  <input type="text" name="adopt_breed_size_restrictions" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain how you will ensure pet-friendly housing" />
+                  <input type="text" name="adopt_breed_size_restrictions" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain how you will ensure pet-friendly housing" />
                 </div>
                 <div>
                   <label class="block font-semibold text-slate-700 mb-1">3. If you are ever required to move somewhere that absolutely does not allow pets, or if you face an extended transition period where you can't have animals, what is your back-up plan for your pet?</label>
-                  <input type="text" name="adopt_no_pet_housing_backup" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain your back-up plan during housing transitions" />
+                  <input type="text" name="adopt_no_pet_housing_backup" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain your back-up plan during housing transitions" />
                 </div>
               </div>
             </div>
@@ -1464,19 +1467,19 @@
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Current/Primary Vet Clinic Name *</label>
-                <input type="text" name="adopt_vet_clinic" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Baytree Animal Hospital" />
+                <input type="text" name="adopt_vet_clinic" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Baytree Animal Hospital" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Vet Clinic Phone Number *</label>
-                <input type="tel" name="adopt_vet_phone" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="(229) 000-0000" />
+                <input type="tel" name="adopt_vet_phone" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="(229) 000-0000" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Years with This Clinic</label>
-                <input type="text" name="adopt_vet_years" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 5 years" />
+                <input type="text" name="adopt_vet_years" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 5 years" />
               </div>
               <div class="sm:col-span-2 lg:col-span-3">
                 <label class="block font-semibold text-slate-700 mb-1">Account Holder Name on Vet File *</label>
-                <input type="text" name="adopt_vet_account" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Exact name records are filed under" />
+                <input type="text" name="adopt_vet_account" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Exact name records are filed under" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">All Pets Spayed/Neutered? *</label>
@@ -1488,20 +1491,20 @@
                 </select>
                 <div id="adopt_pets_spayed_explain_wrap" class="mt-2">
                   <label class="block text-xs font-semibold text-slate-600 mb-1">If "some were &amp; some weren't," please explain:</label>
-                  <input type="text" name="adopt_pets_spayed_explain" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If &quot;some were &amp; some weren't,&quot; please explain..." />
+                  <input type="text" name="adopt_pets_spayed_explain" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If &quot;some were &amp; some weren't,&quot; please explain..." />
                 </div>
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Heartworm Prevention Brand *</label>
-                <input type="text" name="adopt_hw_brand" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Heartgard, Simparica Trio, or N/A" />
+                <input type="text" name="adopt_hw_brand" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Heartgard, Simparica Trio, or N/A" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">Flea &amp; Tick Prevention Brand</label>
-                <input type="text" name="adopt_flea_brand" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. NexGard, Bravecto, Revolution" />
+                <input type="text" name="adopt_flea_brand" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. NexGard, Bravecto, Revolution" />
               </div>
               <div class="sm:col-span-2 lg:col-span-3">
                 <label class="block font-semibold text-slate-700 mb-1">Have You Ever Surrendered, Rehomed, or Given Away a Pet? *</label>
-                <input type="text" name="adopt_surrender_history" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="No, or please explain circumstance fully" />
+                <input type="text" name="adopt_surrender_history" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="No, or please explain circumstance fully" />
               </div>
               <div class="sm:col-span-2 lg:col-span-3">
                 <div class="p-3.5 rounded-xl bg-teal-50 border border-teal-200 text-teal-950 text-xs flex items-start gap-2">
@@ -1542,16 +1545,16 @@
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-3 border-t border-slate-100">
               <div class="sm:col-span-2">
                 <label class="block font-semibold text-slate-700 mb-1 text-xs">Digital Signature (Type Full Legal Name) *</label>
-                <input type="text" name="adopt_signature" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none font-medium" placeholder="Jane Doe" />
+                <input type="text" name="adopt_signature" autocomplete="off" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none font-medium" placeholder="Jane Doe" />
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1 text-xs">Date *</label>
-                <input type="text" name="adopt_signature_date" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="MM/DD/YYYY" />
+                <input type="text" name="adopt_signature_date" autocomplete="off" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="MM/DD/YYYY" />
               </div>
             </div>
 
             <div class="mt-6 flex flex-col sm:flex-row gap-3 no-print">
-              <button type="submit" class="flex-1 py-3.5 rounded-full bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-sm uppercase tracking-wider shadow-lg transition-colors cursor-pointer">
+              <button type="submit" id="adoptSubmitBtn" class="flex-1 py-3.5 rounded-full bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-sm uppercase tracking-wider shadow-lg transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">
                 Submit Adoption Application
               </button>
               <button type="button" onclick="closeModal('adoptModal')" class="py-3.5 px-6 rounded-full bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-sm uppercase tracking-wider transition-colors cursor-pointer">
@@ -3376,25 +3379,145 @@
       }
     }
 
+    // --- Direct Email Endpoint & Shared Formatting Helpers ---
+    const DARE_FORMSUBMIT_URL = 'https://formsubmit.co/ajax/dareadoptions@gmail.com';
+    let lastFormattedContactText = '';
+    let lastContactSubject = '';
+    let lastFormattedAdoptText = '';
+    let lastAdoptSubject = '';
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    async function copyTextWithButtonFeedback(text, btn) {
+      if (!text) return;
+      const originalText = btn ? btn.textContent : '';
+      try {
+        await navigator.clipboard.writeText(text);
+        if (btn) btn.textContent = 'Copied!';
+      } catch (err) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          if (btn) btn.textContent = 'Copied!';
+        } catch (e2) {
+          if (btn) btn.textContent = 'Copy Failed — Please Print/Screenshot';
+        }
+        document.body.removeChild(ta);
+      }
+      if (btn) {
+        setTimeout(() => { btn.textContent = originalText; }, 2500);
+      }
+    }
+
+    function openSafeMailto(to, subject, fullText) {
+      const maxBodyChars = 1500;
+      let body = fullText;
+      if (encodeURIComponent(body).length > maxBodyChars) {
+        body = body.slice(0, 950) + '\r\n\r\n[...Message continues — click "Copy Application Text" on the website and paste here if any lines were trimmed by your email app.]';
+      }
+      window.location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
     // --- Contact Form Handler (Page 11: dareadoptions@gmail.com) ---
-    function handleContactSubmit(e) {
+    async function handleContactSubmit(e) {
       e.preventDefault();
-      const name = document.getElementById('contactName').value;
-      const phone = document.getElementById('contactPhone').value;
-      const email = document.getElementById('contactEmail').value;
-      const subject = document.getElementById('contactSubject').value;
-      const message = document.getElementById('contactMessage').value;
+      const form = document.getElementById('contactForm');
+      const honey = form ? form.querySelector('input[name="_honey"]') : null;
+      if (honey && honey.value) return;
 
-      const body = encodeURIComponent(
-        `Name: ${name}\nPhone: ${phone}\nEmail: ${email}\nSubject: ${subject}\n\nMessage:\n${message}`
-      );
-      
+      const name = (document.getElementById('contactName').value || '').trim();
+      const phone = (document.getElementById('contactPhone').value || '').trim();
+      const email = (document.getElementById('contactEmail').value || '').trim();
+      const subject = (document.getElementById('contactSubject').value || '').trim();
+      const message = (document.getElementById('contactMessage').value || '').trim();
+
+      const submitBtn = document.getElementById('contactSubmitBtn');
+      const originalBtnText = submitBtn ? submitBtn.textContent : 'Send Message to D.A.R.E.';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending Message...';
+      }
+
+      lastContactSubject = `D.A.R.E. Website Inquiry: ${subject} - ${name}`;
+      lastFormattedContactText = [
+        '=== D.A.R.E. ANIMAL RESCUE — WEBSITE INQUIRY ===',
+        '',
+        `Name: ${name}`,
+        `Phone Number: ${phone}`,
+        `Email Address: ${email}`,
+        `Inquiry Subject: ${subject}`,
+        '',
+        'Message:',
+        message
+      ].join('\r\n');
+
       const feedback = document.getElementById('contactFeedback');
-      feedback.innerHTML = `✓ Thank you, ${name}! Your inquiry has been prepared. If your email client does not open automatically, please send directly to <strong>dareadoptions@gmail.com</strong>.`;
-      feedback.classList.remove('hidden');
+      feedback.classList.add('hidden');
 
-      // Trigger native email client with pre-filled content
-      window.location.href = `mailto:dareadoptions@gmail.com?subject=${encodeURIComponent('D.A.R.E. Website Inquiry: ' + subject)}&body=${body}`;
+      try {
+        const response = await fetch(DARE_FORMSUBMIT_URL, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            _subject: lastContactSubject,
+            _replyto: email,
+            _template: 'table',
+            _captcha: 'false',
+            'Name': name,
+            'Phone Number': phone,
+            'Email': email,
+            'Inquiry Subject': subject,
+            'Message': message
+          })
+        });
+
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok || !(data.success === 'true' || data.success === true)) {
+          throw new Error(data.message || 'Direct email service unavailable');
+        }
+
+        feedback.className = 'mt-4 p-4 rounded-xl bg-teal-50 border border-teal-200 text-teal-900 text-xs font-medium text-center space-y-2';
+        feedback.innerHTML = `
+          <p><strong>✓ Thank you, ${escapeHtml(name)}!</strong> Your message has been sent directly to D.A.R.E. Animal Rescue (<strong>dareadoptions@gmail.com</strong>).</p>
+          <p class="text-slate-600">Our volunteer team typically responds within 24 to 48 business hours.</p>
+        `;
+        feedback.classList.remove('hidden');
+        if (form) form.reset();
+      } catch (err) {
+        feedback.className = 'mt-4 p-4 rounded-xl bg-amber-50 border border-amber-300 text-amber-950 text-xs font-medium text-center space-y-3';
+        feedback.innerHTML = `
+          <p>We could not complete automatic delivery right now (${escapeHtml(err.message)}). Use one of the options below to send your message directly to <strong>dareadoptions@gmail.com</strong>:</p>
+          <div class="flex flex-wrap items-center justify-center gap-2">
+            <button type="button" onclick="openSafeMailto('dareadoptions@gmail.com', lastContactSubject, lastFormattedContactText)" class="px-4 py-2 rounded-full bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold uppercase tracking-wider cursor-pointer">
+              Open in Email App
+            </button>
+            <button type="button" onclick="copyTextWithButtonFeedback(lastFormattedContactText, this)" class="px-4 py-2 rounded-full bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 font-bold uppercase tracking-wider cursor-pointer">
+              Copy Message
+            </button>
+          </div>
+        `;
+        feedback.classList.remove('hidden');
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalBtnText;
+        }
+      }
     }
 
     // --- Foster Form Handler ---
@@ -3402,9 +3525,9 @@
       e.preventDefault();
       const form = document.getElementById('fosterForm');
       const formData = new FormData(form);
-      let details = "=== D.A.R.E. FOSTER CARE APPLICATION ===\n\n";
+      let details = "=== D.A.R.E. FOSTER CARE APPLICATION ===\r\n\r\n";
       formData.forEach((value, key) => {
-        details += `${key}: ${value}\n`;
+        details += `${key}: ${value}\r\n`;
       });
 
       const feedback = document.getElementById('fosterFeedback');
@@ -3414,21 +3537,211 @@
       window.location.href = `mailto:dareanimalrescue@gmail.com?subject=${encodeURIComponent('New Foster Care Application - D.A.R.E.')}&body=${encodeURIComponent(details)}`;
     }
 
-    // --- Adoption Form Handler (Page 11: dareadoptions@gmail.com) ---
-    function handleAdoptSubmit(e) {
+    // --- Adoption Form Handler (Direct Table Delivery to dareadoptions@gmail.com) ---
+    async function handleAdoptSubmit(e) {
       e.preventDefault();
       const form = document.getElementById('adoptForm');
+      const honey = form ? form.querySelector('input[name="_honey"]') : null;
+      if (honey && honey.value) return;
+
+      const submitBtn = document.getElementById('adoptSubmitBtn');
+      const originalBtnText = submitBtn ? submitBtn.textContent : 'Submit Adoption Application';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Submitting Application...';
+      }
+
       const formData = new FormData(form);
-      let details = "=== D.A.R.E. PET ADOPTION APPLICATION ===\n\n";
-      formData.forEach((value, key) => {
-        details += `${key}: ${value}\n`;
+      const val = (key) => String(formData.get(key) || '').trim();
+      const withOther = (mainKey, otherKey) => {
+        const mainVal = val(mainKey);
+        const otherVal = val(otherKey);
+        if (!otherVal) return mainVal;
+        return mainVal ? `${mainVal} — ${otherVal}` : otherVal;
+      };
+
+      const applicantName = val('adopt_name');
+      const applicantEmail = val('adopt_email');
+      const petName = val('adopt_pet_name');
+
+      const sections = [
+        {
+          title: 'SECTION 1: PET OF INTEREST & PREFERENCES',
+          rows: [
+            ['Name of Specific Pet (if seen)', petName || 'Not specified'],
+            ['Pet Type Preference', val('adopt_pet_type')],
+            ['Gender Preference', val('adopt_gender_pref')],
+            ['Primary Reason for Adopting', withOther('adopt_reason', 'adopt_reason_other')],
+            ['Preferred Age / Energy Level', val('adopt_age_energy')]
+          ]
+        },
+        {
+          title: 'SECTION 2: APPLICANT & HOUSEHOLD DETAILS',
+          rows: [
+            ['Full Legal Name', applicantName],
+            ['Date of Birth & Age', val('adopt_age_dob')],
+            ['Phone Number', val('adopt_phone')],
+            ['Email', applicantEmail],
+            ['Time at Current Address', val('adopt_residence_duration')],
+            ['Physical Residential Address', val('adopt_address')],
+            ['Living Situation', withOther('adopt_household_type', 'adopt_household_type_other')],
+            ['Number of Adults in Home', val('adopt_adults_count')],
+            ['Children in Home & Ages', val('adopt_children') || 'None listed'],
+            ['Pet Allergies in Household', val('adopt_allergies')],
+            ['Household in Full Agreement', val('adopt_household_agreement')],
+            ['Prior Rescue/Shelter Adoption', val('adopt_prior_adoption') || 'None listed'],
+            ['Agree to Home Visit (In-Person/Virtual)', val('adopt_home_visit_agree')]
+          ]
+        },
+        {
+          title: 'SECTION 3: HOUSING, LIVING ENVIRONMENT & DAILY CARE',
+          rows: [
+            ['Housing Type', withOther('adopt_home_type', 'adopt_home_type_other')],
+            ['Own or Rent', withOther('adopt_own_rent', 'adopt_own_rent_other')],
+            ...(val('adopt_landlord') ? [['Landlord Name, Phone & Pet Policy', val('adopt_landlord')]] : []),
+            ['Yard Fence Status', val('adopt_fence_status')],
+            ...(val('adopt_fence') ? [['Fence Type & Height', val('adopt_fence')]] : []),
+            ['Hours Pet Alone Daily', val('adopt_hours_alone')],
+            ['Where Kept When Home Alone', withOther('adopt_day_location', 'adopt_day_location_other')],
+            ['Where Pet Will Sleep at Night', val('adopt_night_location')],
+            ['Daily Quality Time & Exercise Commitment', val('adopt_quality_time') || 'Not provided'],
+            ['Plan if Moving to Pet-Restricted Housing', val('adopt_move_plan') || 'Not provided'],
+            ['For Dogs: Daily Exercise Routine', val('adopt_dog_exercise_plan') || 'Not provided'],
+            ['For Cats: Strictly Indoor & Declaw Policy', val('adopt_cat_indoor_declaw')]
+          ]
+        },
+        {
+          title: 'SECTION 4: SECONDARY CAREGIVER, WORK SCHEDULE & BACKUP PLANS',
+          rows: [
+            ['Secondary Caregiver Full Name', val('adopt_caregiver_name') || 'Not provided'],
+            ['Caregiver Phone Number', val('adopt_caregiver_phone') || 'Not provided'],
+            ['Relationship to Applicant', val('adopt_caregiver_rel') || 'Not provided'],
+            ['Caregiver Physical Address & Email', val('adopt_caregiver_address') || 'Not provided'],
+            ['Vacation & Travel Arrangements', val('adopt_vacation_care') || 'Not provided'],
+            ['Secondary Caregiver Consent Confirmed', val('adopt_caregiver_consent') === 'Yes' ? 'Yes, confirmed' : 'Not checked'],
+            ['Caregiver Q1: How Close Do They Live', val('adopt_caregiver_distance') || 'Not provided'],
+            ['Caregiver Q2: How Often They Interact with Pets', val('adopt_caregiver_interaction') || 'Not provided'],
+            ['Caregiver Q3: Full-Term Custody vs. Emergency Contact', val('adopt_caregiver_full_custody') || 'Not provided'],
+            ['Caregiver Q4: Backup Plan if Caregiver Housing Changes', val('adopt_caregiver_backup_plan') || 'Not provided'],
+            ['Workday Schedule & Midday Break Plan', val('adopt_workday_plan')],
+            ['Short-Notice Work/Travel Contact Person', val('adopt_short_notice_person')],
+            ['Local Walkers / Sitters / Boarding Budget Ready', val('adopt_pet_services_budget') || 'Not provided'],
+            ['Relocation Plan (Next 2-3 Years & Move Costs)', val('adopt_relocation_steps') || 'Not provided'],
+            ['Familiar with Breed/Size Restrictions', val('adopt_breed_size_restrictions') || 'Not provided'],
+            ['Backup Plan for No-Pet Housing Transition', val('adopt_no_pet_housing_backup') || 'Not provided'],
+            ['Illness or Tragedy Long-Term Plan', val('adopt_tragedy_plan') || 'Not provided']
+          ]
+        },
+        {
+          title: 'SECTION 5: PET EXPERIENCE & VETERINARY HISTORY (PAST 15 YEARS)',
+          rows: [
+            ['Current Pets in Home', val('adopt_current_pets') || 'None listed'],
+            ['Pets Owned in Past 15 Years', val('adopt_past_pets')],
+            ['Primary Vet Clinic Name', val('adopt_vet_clinic')],
+            ['Vet Clinic Phone Number', val('adopt_vet_phone')],
+            ['Years with This Clinic', val('adopt_vet_years') || 'Not provided'],
+            ['Account Holder Name on Vet File', val('adopt_vet_account')],
+            ['All Pets Spayed/Neutered', withOther('adopt_pets_spayed_neutered', 'adopt_pets_spayed_explain')],
+            ['Heartworm Prevention Brand', val('adopt_hw_brand')],
+            ['Flea & Tick Prevention Brand', val('adopt_flea_brand') || 'Not provided'],
+            ['Ever Surrendered / Rehomed / Given Away a Pet', val('adopt_surrender_history')]
+          ]
+        },
+        {
+          title: 'SECTION 6: CERTIFICATIONS & DIGITAL SIGNATURE',
+          rows: [
+            ['All Required Certifications Checked', 'Yes (Age 25+, Vet/Landlord Auth, 2-Week Trial & $100 Fee, Truthfulness)'],
+            ['Digital Signature (Full Legal Name)', val('adopt_signature')],
+            ['Signature Date', val('adopt_signature_date')]
+          ]
+        }
+      ];
+
+      lastAdoptSubject = `New Adoption Application - ${applicantName}${petName ? ' (' + petName + ')' : ''} - D.A.R.E.`;
+
+      const payload = {
+        _subject: lastAdoptSubject,
+        _replyto: applicantEmail,
+        _template: 'table',
+        _captcha: 'false'
+      };
+
+      const textLines = [
+        '==================================================',
+        'D.A.R.E. ANIMAL RESCUE — PET ADOPTION APPLICATION',
+        '=================================================='
+      ];
+
+      sections.forEach((section, idx) => {
+        payload[`--- SECTION ${idx + 1} ---`] = section.title.replace(/^SECTION \d+:\s*/, '');
+        textLines.push('', `[${section.title}]`);
+        section.rows.forEach(([label, value]) => {
+          payload[label] = value;
+          textLines.push(`${label}: ${value}`);
+        });
       });
 
-      const feedback = document.getElementById('adoptFeedback');
-      feedback.innerHTML = `✓ Thank you! Your Adoption Application is ready to send. If your email app does not open immediately, please print/save as PDF or email directly to <strong>dareadoptions@gmail.com</strong>.`;
-      feedback.classList.remove('hidden');
+      lastFormattedAdoptText = textLines.join('\r\n');
 
-      window.location.href = `mailto:dareadoptions@gmail.com?subject=${encodeURIComponent('New Adoption Application - D.A.R.E.')}&body=${encodeURIComponent(details)}`;
+      const feedback = document.getElementById('adoptFeedback');
+      feedback.classList.add('hidden');
+
+      try {
+        const response = await fetch(DARE_FORMSUBMIT_URL, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok || !(data.success === 'true' || data.success === true)) {
+          throw new Error(data.message || 'Direct email service unavailable');
+        }
+
+        feedback.className = 'mt-4 p-5 rounded-xl bg-teal-50 border border-teal-200 text-teal-950 text-xs font-medium text-center space-y-3';
+        feedback.innerHTML = `
+          <p class="text-sm font-black text-dareTeal-800">✓ Thank you, ${escapeHtml(applicantName)}! Your Adoption Application Has Been Sent!</p>
+          <p>Your completed application was delivered directly to D.A.R.E. Animal Rescue at <strong>dareadoptions@gmail.com</strong>.</p>
+          <p class="text-slate-700"><strong>Next Step Reminder:</strong> Please call your veterinary clinic (<strong>${escapeHtml(val('adopt_vet_clinic'))}</strong>) today to authorize release of your veterinary records to <strong>D.A.R.E. Animal Rescue</strong> so your application review can begin.</p>
+          <div class="flex flex-wrap items-center justify-center gap-2 pt-1 no-print">
+            <button type="button" onclick="window.print()" class="px-4 py-2 rounded-full bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold uppercase tracking-wider cursor-pointer">
+              Print / Save PDF Copy
+            </button>
+            <button type="button" onclick="copyTextWithButtonFeedback(lastFormattedAdoptText, this)" class="px-4 py-2 rounded-full bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 font-bold uppercase tracking-wider cursor-pointer">
+              Copy Application Text
+            </button>
+          </div>
+        `;
+        feedback.classList.remove('hidden');
+        feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      } catch (err) {
+        feedback.className = 'mt-4 p-5 rounded-xl bg-amber-50 border border-amber-300 text-amber-950 text-xs font-medium text-center space-y-3';
+        feedback.innerHTML = `
+          <p class="text-sm font-bold">Automatic delivery could not be completed right now (${escapeHtml(err.message)}).</p>
+          <p>Your answers have <strong>not</strong> been cleared. Please use one of the buttons below to copy or email your formatted application directly to <strong>dareadoptions@gmail.com</strong>, or print/save it as a PDF:</p>
+          <div class="flex flex-wrap items-center justify-center gap-2 pt-1 no-print">
+            <button type="button" onclick="copyTextWithButtonFeedback(lastFormattedAdoptText, this)" class="px-4 py-2 rounded-full bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold uppercase tracking-wider cursor-pointer">
+              Copy Formatted Application
+            </button>
+            <button type="button" onclick="openSafeMailto('dareadoptions@gmail.com', lastAdoptSubject, lastFormattedAdoptText)" class="px-4 py-2 rounded-full bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 font-bold uppercase tracking-wider cursor-pointer">
+              Open in Email App
+            </button>
+            <button type="button" onclick="window.print()" class="px-4 py-2 rounded-full bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 font-bold uppercase tracking-wider cursor-pointer">
+              Print / Save PDF
+            </button>
+          </div>
+        `;
+        feedback.classList.remove('hidden');
+        feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalBtnText;
+        }
+      }
     }
 
     // --- Dynamic Form Field Helpers (Always visible per Mechelle's notes, auto-focus when selected) ---
