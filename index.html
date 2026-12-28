@@ -2240,6 +2240,204 @@
           </div>
         </div>
 
+        <!-- Dog 3: Nova (1 Photo) -->
+        <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div onclick="switchPetPhoto('nova', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view picture">
+              <img id="nova-main-img" src="available dogs for adoption/nova-1.jpg" alt="Meet Nova — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="nova-photo-counter">
+                Photo 1 of 1
+              </div>
+              <div class="absolute top-3 right-3 bg-white/95 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-dareTeal-700 shadow-sm">
+                Available Dog
+              </div>
+            </div>
+
+            <!-- Thumbnail Switcher Bar -->
+            <div class="flex items-center justify-center gap-3 py-2.5 bg-slate-100 border-b border-slate-200">
+              <button type="button" onclick="setPetPhoto('nova', 0)" id="nova-thumb-0" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
+                <img src="available dogs for adoption/nova-1.jpg" alt="Nova photo 1 thumbnail" class="w-full h-full object-cover" />
+              </button>
+            </div>
+
+            <div class="p-5 text-center">
+              <h4 class="text-xl font-black text-slate-900">Nova</h4>
+              <p class="text-xs font-semibold text-dareTeal-700 mt-0.5">3-Year-Old Black Lab / Weimaraner Mix &bull; ~60 lbs</p>
+              <div class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 text-left space-y-2.5">
+                <p>
+                  I am the foster mom of two beautiful 3-year old Black Lab/Weimaraner mixed dogs named Gunner and Nova. They are brother and sister. Although this is Nova&rsquo;s page, I would like to take a moment to tell you their story.
+                </p>
+                <p>
+                  We received a call about three dogs, whose owner was hospitalized. By the time we became aware of the situation, the dogs had gone several days without food and water. They were living outside with a wireless fence system, but thankfully, they had a carport, which provided shelter from the elements.
+                </p>
+                <p>
+                  Upon arriving at the home, we were met by three very happy and hungry dogs. Along with help from the neighbor, we kept them fed, watered, and provided cozy beds until we were able to meet with the owner and have him surrender them to us. We are now providing a foster home for Gunner and Nova. The third dog, Dexter, is a little Jack Russell mix. The neighbor provided a temporary foster home for him.
+                </p>
+                <p>
+                  Now, more about Nova. She is a sweetheart of a dog, extremely affectionate. I call her my &ldquo;check-back girl.&rdquo; Every time we walk, she&rsquo;s quick to check back with me to make sure I am OK. She never lets me get too far out of her sight and will walk along with me, right by my side. We live on five fenced in acres, and we take the dogs out several times a day to let them run the property. Let me just say that there is something truly magical about watching these two dogs run side-by-side with their tails held high and the sun reflecting off their glossy coats. It&rsquo;s pure joy in motion to see them so happy and free. A photo or video just can&rsquo;t capture the moment. Gunner likes to run in the woods, but Nova would prefer to walk with me. She is a big baby. She likes to lean into you when you pet her. She is actually a 60 pound lap dog. Nova is an exceptional dog who would really benefit from training. <strong>(DARE will cover the cost for a training class for Nova.)</strong>
+                </p>
+                <p>
+                  Both dogs live in a little home, made just for dogs with heat and air and cozy beds with a yard attached. The dogs have not been destructive. No chewing up beds or walls&hellip; I&rsquo;ve been very pleased so far with their behavior.
+                </p>
+                <p class="font-semibold text-slate-700">
+                  To learn more about Gunner or Dexter, please scroll down to find their page.
+                </p>
+              </div>
+              <div class="mt-4 p-3.5 rounded-2xl bg-teal-50/80 border border-teal-200 text-left space-y-2 text-xs text-slate-700 leading-relaxed">
+                <p class="font-black uppercase tracking-wider text-dareTeal-800 text-[11px]">Important Notes:</p>
+                <p>
+                  Although Gunner and Nova are hunting breeds, they are companion dogs at heart and will not be adopted out for hunting. We are looking for loving homes where they will be treated as true members of the family. While having land or a spacious property would be a wonderful bonus, we are open to any living situation that best fits their needs and will evaluate homes on a case-by-case basis.
+                </p>
+                <p>
+                  Gunner and Nova get along well, though Nova can be a bit dominant over Gunner. Because of this dynamic, we think they could both thrive in separate homes and are open to adopting them out individually.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="px-5 pb-5">
+            <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
+              <button onclick="closeModal('dogsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+                Apply to See if You're a Good Match for Nova
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dog 4: Gunner (3-Photo Interactive Carousel) -->
+        <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div onclick="switchPetPhoto('gunner', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
+              <img id="gunner-main-img" src="available dogs for adoption/gunner-1.jpg" alt="Meet Gunner — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="gunner-photo-counter">
+                Photo 1 of 3
+              </div>
+              <div class="absolute top-3 right-3 bg-white/95 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-dareTeal-700 shadow-sm">
+                Available Dog
+              </div>
+            </div>
+
+            <!-- Thumbnail Switcher Bar -->
+            <div class="flex items-center justify-center gap-3 py-2.5 bg-slate-100 border-b border-slate-200">
+              <button type="button" onclick="setPetPhoto('gunner', 0)" id="gunner-thumb-0" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
+                <img src="available dogs for adoption/gunner-1.jpg" alt="Gunner photo 1 thumbnail" class="w-full h-full object-cover" />
+              </button>
+              <button type="button" onclick="setPetPhoto('gunner', 1)" id="gunner-thumb-1" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
+                <img src="available dogs for adoption/gunner-2.jpg" alt="Gunner photo 2 thumbnail" class="w-full h-full object-cover" />
+              </button>
+              <button type="button" onclick="setPetPhoto('gunner', 2)" id="gunner-thumb-2" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
+                <img src="available dogs for adoption/gunner-3.jpg" alt="Gunner photo 3 thumbnail" class="w-full h-full object-cover" />
+              </button>
+            </div>
+
+            <div class="p-5 text-center">
+              <h4 class="text-xl font-black text-slate-900">Gunner</h4>
+              <p class="text-xs font-semibold text-dareTeal-700 mt-0.5">3-Year-Old Black Lab / Weimaraner Mix &bull; ~60 lbs</p>
+              <div class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 text-left space-y-2.5">
+                <p>
+                  I am the foster mom of two beautiful 3-year old Black Lab/Weimaraner mixed dogs named Gunner and Nova. They are brother and sister. Although this is Gunner&rsquo;s page, I would like to take a moment to tell you their story.
+                </p>
+                <p>
+                  We received a call about three dogs, whose owner was hospitalized. By the time we became aware of the situation, the dogs had gone several days without food and water. They were living outside with a wireless fence system, but thankfully, they had a carport, which provided shelter from the elements.
+                </p>
+                <p>
+                  Upon arriving at the home, we were met by three very happy and hungry dogs. Along with help from the neighbor, we kept them fed, watered, and provided cozy beds until we were able to meet with the owner and have him surrender them to us. We are now providing a foster home for Gunner and Nova. The third dog, Dexter, is a little Jack Russell mix. The neighbor provided a temporary foster home for him.
+                </p>
+                <p>
+                  Now, more about Gunner. I call Gunner my respectful gentleman. He will stand back and wait for his turn to be petted. He is a very loving soul. He likes to lean into you when you pet him, and he will put his head in your lap and look back up at you with eyes that just melt your heart. He will also crawl into your lap if you let him. Gunner loves running the property and going into the woods. We have several stray cats on the property (all fixed, of course), and he is fixated on them. I&rsquo;m sure he sees them as he would a rabbit or a squirrel. For that reason, I don&rsquo;t know if I would trust him with cats. Gunner is an exceptional dog who would really benefit from training. <strong>(DARE will cover the cost for a training class for Gunner.)</strong>
+                </p>
+                <p>
+                  Both Gunner and Nova live in a little home, made just for dogs with heat and air and cozy beds with a yard attached. The dogs have not been destructive. No chewing up beds or walls&hellip; I&rsquo;ve been very pleased so far with their behavior.
+                </p>
+                <p class="font-semibold text-slate-700">
+                  To learn more about Nova or Dexter, please scroll to find their page.
+                </p>
+              </div>
+              <div class="mt-4 p-3.5 rounded-2xl bg-teal-50/80 border border-teal-200 text-left space-y-2 text-xs text-slate-700 leading-relaxed">
+                <p class="font-black uppercase tracking-wider text-dareTeal-800 text-[11px]">Important Notes:</p>
+                <p>
+                  Although Gunner and Nova are hunting breeds, they are companion dogs at heart and will not be adopted out for hunting. We are looking for loving homes where they will be treated as true members of the family. While having land or a spacious property would be a wonderful bonus, we are open to any living situation that best fits their needs and will evaluate homes on a case-by-case basis.
+                </p>
+                <p>
+                  Gunner and Nova get along well, though Nova can be a bit dominant over Gunner. Because of this dynamic, we think they could both thrive in separate homes and are open to adopting them out individually.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="px-5 pb-5">
+            <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
+              <button onclick="closeModal('dogsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+                Apply to See if You're a Good Match for Gunner
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dog 5: Dexter (3-Photo Interactive Carousel) -->
+        <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div onclick="switchPetPhoto('dexter', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
+              <img id="dexter-main-img" src="available dogs for adoption/dexter-1.jpg" alt="Meet Dexter — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="dexter-photo-counter">
+                Photo 1 of 3
+              </div>
+              <div class="absolute top-3 right-3 bg-white/95 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-dareTeal-700 shadow-sm">
+                Available Dog
+              </div>
+            </div>
+
+            <!-- Thumbnail Switcher Bar -->
+            <div class="flex items-center justify-center gap-3 py-2.5 bg-slate-100 border-b border-slate-200">
+              <button type="button" onclick="setPetPhoto('dexter', 0)" id="dexter-thumb-0" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
+                <img src="available dogs for adoption/dexter-1.jpg" alt="Dexter photo 1 thumbnail" class="w-full h-full object-cover" />
+              </button>
+              <button type="button" onclick="setPetPhoto('dexter', 1)" id="dexter-thumb-1" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
+                <img src="available dogs for adoption/dexter-2.jpg" alt="Dexter photo 2 thumbnail" class="w-full h-full object-cover" />
+              </button>
+              <button type="button" onclick="setPetPhoto('dexter', 2)" id="dexter-thumb-2" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
+                <img src="available dogs for adoption/dexter-3.jpg" alt="Dexter photo 3 thumbnail" class="w-full h-full object-cover" />
+              </button>
+            </div>
+
+            <div class="p-5 text-center">
+              <h4 class="text-xl font-black text-slate-900">Dexter</h4>
+              <p class="text-xs font-semibold text-dareTeal-700 mt-0.5">3-Year-Old Jack Russell Terrier Mix &bull; Small</p>
+              <div class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 text-left space-y-2.5">
+                <p>
+                  I am the foster mom of two beautiful 3-year old Black Lab/Weimaraner mixed dogs named Gunner and Nova. They are brother and sister. Although this is Dexter&rsquo;s page, I would like to take a moment to tell you their story.
+                </p>
+                <p>
+                  We received a call about three dogs, whose owner was hospitalized. By the time we became aware of the situation, the dogs had gone several days without food and water. They were living outside with a wireless fence system, but thankfully, they had a carport, which provided shelter from the elements.
+                </p>
+                <p>
+                  Upon arriving at the home, we were met by three very happy and hungry dogs. Along with help from the neighbor, we kept them fed, watered, and provided cozy beds until we were able to meet with the owner and have him surrender them to us. We are now providing a foster home for Gunner and Nova. The third dog, Dexter, is a little Jack Russell mix. The neighbor provided a temporary foster home for him.
+                </p>
+                <p>
+                  Meet Dexter. He is a three-year-old Jack Russell terrier mix. He is a small dog with a big heart. Dexter is very loving and just wants to be near you at all times, preferably in your lap. He does have a bossy side, but who can blame him after living with two 60-lb Lab mixes who just walked right over him and even sat on him. LOL! He did his best to keep them in line.
+                </p>
+                <p class="p-3 rounded-xl bg-amber-50 border border-amber-300 text-amber-950 font-semibold text-xs leading-relaxed">
+                  Dexter had a very temporary foster home, but his time has run out. We are desperately seeking a suitable foster or adopter for him ASAP!
+                </p>
+                <p>
+                  If you are looking for a sweet little companion dog, Dexter may be just the right fella&rsquo; for you.
+                </p>
+              </div>
+              <div class="mt-4 p-3.5 rounded-2xl bg-teal-50/80 border border-teal-200 text-left space-y-1.5 text-xs text-slate-700 leading-relaxed">
+                <p class="font-black uppercase tracking-wider text-dareTeal-800 text-[11px]">Note:</p>
+                <p>
+                  According to the owner, he was house trained, but sadly, he has been living outside doing as he pleases. He will need to get back on the schedule and learn his house manners. It won&rsquo;t take him long. He is extremely smart!
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="px-5 pb-5">
+            <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
+              <button onclick="closeModal('dogsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+                Apply to Adopt or Foster Dexter
+              </button>
+            </div>
+          </div>
+        </div>
+
       </div>
 
       <div class="mt-6 pt-4 border-t border-slate-200 flex flex-col sm:flex-row gap-3">
@@ -3165,6 +3363,34 @@
         photos: [
           'available dogs for adoption/buddy-1.jpg',
           'available dogs for adoption/buddy-2.jpg'
+        ]
+      },
+      nova: {
+        name: 'Nova',
+        thumbSize: 'w-12 h-12',
+        index: 0,
+        photos: [
+          'available dogs for adoption/nova-1.jpg'
+        ]
+      },
+      gunner: {
+        name: 'Gunner',
+        thumbSize: 'w-12 h-12',
+        index: 0,
+        photos: [
+          'available dogs for adoption/gunner-1.jpg',
+          'available dogs for adoption/gunner-2.jpg',
+          'available dogs for adoption/gunner-3.jpg'
+        ]
+      },
+      dexter: {
+        name: 'Dexter',
+        thumbSize: 'w-12 h-12',
+        index: 0,
+        photos: [
+          'available dogs for adoption/dexter-1.jpg',
+          'available dogs for adoption/dexter-2.jpg',
+          'available dogs for adoption/dexter-3.jpg'
         ]
       },
       harley: {
