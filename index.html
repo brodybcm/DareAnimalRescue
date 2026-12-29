@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>D.A.R.E. Animal Rescue | Valdosta, GA | 501(c)(3) Nonprofit</title>
-  <meta name="description" content="D.A.R.E. Animal Rescue (Defending, Advocating, Rescuing, Educating) is a 501(c)(3) nonprofit animal rescue serving Valdosta, Lowndes County, GA and surrounding communities. Adopt, foster, donate, and volunteer today." />
+  <title>D.A.R.E. Animal Rescue | Dog &amp; Cat Adoption in Valdosta, GA</title>
+  <meta name="description" content="Adopt a dog or cat in Valdosta, GA with D.A.R.E. Animal Rescue. Meet available pets, learn about our $100 adoption fee, and support lifelong senior pet care." />
   <link rel="canonical" href="https://dareanimalrescue.com/" />
 
   <!-- Website Favicons (Browser Tabs, Bookmarks, Mobile & Google Search 48px-Multiple Compliance) -->
@@ -33,34 +33,8 @@
   <meta name="twitter:description" content="501(c)(3) nonprofit dog and cat rescue in Valdosta, GA. Finding loving homes for adoptable pets and providing lifelong senior care." />
   <meta name="twitter:image" content="https://raw.githubusercontent.com/brodybcm/DareAnimalRescue/main/og-preview.png" />
 
-  <!-- Tailwind CSS via CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            dareTeal: {
-              50: '#ecfeff',
-              100: '#cffafe',
-              200: '#a5f3fc',
-              300: '#67e8f9',
-              400: '#22d3ee',
-              500: '#00A1B3', /* Signature DARE Teal from old website buttons */
-              600: '#008b9b',
-              700: '#0e7490',
-              800: '#155e75',
-              900: '#164e63',
-            },
-            dareDark: '#121619',
-          },
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Compiled Tailwind CSS (local, production-minified) -->
+  <link rel="stylesheet" href="styles.css" />
 
   <!-- Schema.org Structured Data for Local SEO & Nonprofit Discovery -->
   <script type="application/ld+json">
@@ -333,7 +307,7 @@
             <!-- View Dogs Card -->
             <button type="button" onclick="openModal('dogsModal')" class="group rounded-3xl overflow-hidden bg-white hover:bg-teal-50/60 border-2 border-slate-200 hover:border-dareTeal-500 shadow-sm hover:shadow-lg transition-all text-center flex flex-col cursor-pointer">
               <div class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200">
-                <img src="view-dogs.jpg" alt="View Available Dogs — Adopt Me &amp; I Will Love You Forever" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300" />
+                <img src="view-dogs.jpg" loading="lazy" decoding="async" alt="View Available Dogs — Adopt Me &amp; I Will Love You Forever" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300" />
               </div>
               <div class="p-5 flex flex-col items-center justify-center gap-3 w-full">
                 <span class="px-6 py-3 rounded-full bg-dareTeal-500 group-hover:bg-dareTeal-600 text-white font-black text-sm uppercase tracking-wider shadow-sm transition-colors w-full sm:w-auto">
@@ -345,7 +319,7 @@
             <!-- View Cats Card -->
             <button type="button" onclick="openModal('catsModal')" class="group rounded-3xl overflow-hidden bg-white hover:bg-teal-50/60 border-2 border-slate-200 hover:border-dareTeal-500 shadow-sm hover:shadow-lg transition-all text-center flex flex-col cursor-pointer">
               <div class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200">
-                <img src="view-cats.jpg" alt="View Available Cats" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" />
+                <img src="view-cats.jpg" loading="lazy" decoding="async" alt="View Available Cats" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" />
               </div>
               <div class="p-5 flex flex-col items-center justify-center gap-3 w-full">
                 <span class="px-6 py-3 rounded-full bg-dareTeal-500 group-hover:bg-dareTeal-600 text-white font-black text-sm uppercase tracking-wider shadow-sm transition-colors w-full sm:w-auto">
@@ -360,7 +334,7 @@
           <div class="mt-6 max-w-sm mx-auto">
             <a href="https://www.petfinder.com/member/us/ga/valdosta/dare-animal-rescue-ga834/" target="_blank" rel="noopener noreferrer" class="group rounded-3xl overflow-hidden bg-white hover:bg-teal-50/60 border-2 border-slate-200 hover:border-dareTeal-500 shadow-sm hover:shadow-lg transition-all text-center flex flex-col cursor-pointer">
               <div class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200">
-                <img src="pixi-petfinder.jpg" alt="Pixi — View D.A.R.E. Animal Rescue on Petfinder" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" />
+                <img src="pixi-petfinder.jpg" loading="lazy" decoding="async" alt="Pixi — View D.A.R.E. Animal Rescue on Petfinder" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" />
               </div>
               <div class="p-5 flex flex-col items-center justify-center gap-3 w-full">
                 <span class="px-6 py-3 rounded-full bg-dareTeal-500 group-hover:bg-dareTeal-600 text-white font-black text-sm uppercase tracking-wider shadow-sm transition-colors w-full sm:w-auto">
@@ -381,7 +355,7 @@
             <div id="adoption-process" class="scroll-mt-24 sm:scroll-mt-32">
               <button type="button" onclick="openModal('adoptionProcessModal')" class="w-full h-full group rounded-3xl overflow-hidden bg-white hover:bg-teal-50/60 border-2 border-slate-200 hover:border-dareTeal-500 shadow-sm hover:shadow-lg transition-all text-center flex flex-col cursor-pointer">
                 <div class="relative h-56 sm:h-60 w-full overflow-hidden bg-slate-200">
-                  <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=700&q=80" alt="Dog and cat together - Adoption Process" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                  <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=700&q=80" loading="lazy" decoding="async" alt="Dog and cat together - Adoption Process" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
                 </div>
                 <div class="p-5 flex-1 flex flex-col items-center justify-center gap-3 w-full">
                   <span class="px-6 py-3 rounded-full bg-dareTeal-500 group-hover:bg-dareTeal-600 text-white font-black text-sm uppercase tracking-wider shadow-sm transition-colors w-full sm:w-auto">
@@ -395,7 +369,7 @@
             <div id="adoption-requirements" class="scroll-mt-24 sm:scroll-mt-32">
               <button type="button" onclick="openModal('adoptionRequirementsModal')" class="w-full h-full group rounded-3xl overflow-hidden bg-white hover:bg-teal-50/60 border-2 border-slate-200 hover:border-dareTeal-500 shadow-sm hover:shadow-lg transition-all text-center flex flex-col cursor-pointer">
                 <div class="relative h-56 sm:h-60 w-full overflow-hidden bg-slate-200">
-                  <img src="two-dogs-two-cats.jpg" alt="Two dogs and two cats together - Adoption Eligibility Requirements" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                  <img src="two-dogs-two-cats.jpg" loading="lazy" decoding="async" alt="Two dogs and two cats together - Adoption Eligibility Requirements" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
                 </div>
                 <div class="p-5 flex-1 flex flex-col items-center justify-center gap-3 w-full">
                   <span class="px-6 py-3 rounded-full bg-dareTeal-500 group-hover:bg-dareTeal-600 text-white font-black text-sm uppercase tracking-wider shadow-sm transition-colors w-full sm:w-auto">
@@ -578,7 +552,7 @@
 
         <!-- Senior Dogs & Cats Photo -->
         <div class="max-w-3xl mx-auto mb-10 rounded-3xl overflow-hidden shadow-md border border-slate-200 bg-slate-100">
-          <img src="senior-pets.jpg" alt="Senior rescue dogs and cats resting comfortably together on a cozy couch" class="w-full h-64 sm:h-80 md:h-96 object-cover" />
+          <img src="senior-pets.jpg" loading="lazy" decoding="async" alt="Senior rescue dogs and cats resting comfortably together on a cozy couch" class="w-full h-64 sm:h-80 md:h-96 object-cover" />
         </div>
 
         <div class="max-w-3xl mx-auto text-center space-y-4 mb-12">
@@ -934,7 +908,7 @@
   <!-- ================================================================= -->
   <!-- MODAL 1: PROCESS TO BE A FOSTER PARENT                            -->
   <!-- ================================================================= -->
-  <div id="fosterModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="fosterModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 printable-modal">
       
       <!-- Modal Header -->
@@ -965,7 +939,7 @@
             <strong>First,</strong> please read over the <button type="button" onclick="closeModal('fosterModal'); openModal('adoptionProcessModal');" class="text-dareTeal-700 underline font-black hover:text-dareTeal-900 cursor-pointer">adoption process</button> &amp; <button type="button" onclick="closeModal('fosterModal'); openModal('adoptionRequirementsModal');" class="text-dareTeal-700 underline font-black hover:text-dareTeal-900 cursor-pointer">eligibility requirements</button> to ensure that you are qualified to foster.
           </p>
           <p>
-            <strong>Second,</strong> complete the <button type="button" onclick="closeModal('fosterModal'); openModal('adoptModal');" class="text-dareTeal-700 underline font-black hover:text-dareTeal-900 cursor-pointer">adoption application</button>, specifically the sections listed below.
+            <strong>Second,</strong> complete the <button type="button" onclick="openFosterApplication()" class="text-dareTeal-700 underline font-black hover:text-dareTeal-900 cursor-pointer">adoption application</button>, specifically the sections listed below.
           </p>
           <p>
             Once you submit your foster application, a D.A.R.E. Representative will contact you by email or phone.
@@ -1021,7 +995,7 @@
 
         <!-- Footer Buttons -->
         <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row gap-3 no-print">
-          <button type="button" onclick="closeModal('fosterModal'); openModal('adoptModal');" class="flex-1 py-3.5 px-6 rounded-full bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wider text-center shadow-md transition-colors cursor-pointer">
+          <button type="button" onclick="openFosterApplication()" class="flex-1 py-3.5 px-6 rounded-full bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wider text-center shadow-md transition-colors cursor-pointer">
             Open Application to Foster
           </button>
           <button type="button" onclick="closeModal('fosterModal')" class="py-3.5 px-8 rounded-full bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer">
@@ -1037,7 +1011,7 @@
   <!-- ================================================================= -->
   <!-- MODAL 2: ADOPTION APPLICATION (INTERACTIVE + PRINTABLE)          -->
   <!-- ================================================================= -->
-  <div id="adoptModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-3 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="adoptModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-3 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-slate-200 printable-modal">
       
       <!-- Modal Header -->
@@ -1092,12 +1066,12 @@
             </h4>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div class="sm:col-span-1">
-                <label class="block font-semibold text-slate-700 mb-1">Name of Specific Pet (if seen)</label>
-                <input type="text" name="adopt_pet_name" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Lexi, Piper, Buddy, or Any" />
+                <label for="adopt_pet_name" class="block font-semibold text-slate-700 mb-1">Name of Specific Pet (if seen)</label>
+                <input id="adopt_pet_name" type="text" name="adopt_pet_name" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Lexi, Piper, Buddy, or Any" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Pet Type Preference *</label>
-                <select name="adopt_pet_type" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                <label for="adopt_pet_type" class="block font-semibold text-slate-700 mb-1">Pet Type Preference *</label>
+                <select id="adopt_pet_type" name="adopt_pet_type" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="Dog / Puppy (up to 1 year)">Dog / Puppy (up to 1 year)</option>
                   <option value="Dog / Adult">Dog / Adult</option>
                   <option value="Dog / Senior (8+)">Dog / Senior (8+)</option>
@@ -1108,15 +1082,15 @@
                 </select>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Gender Preference</label>
-                <select name="adopt_gender_pref" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                <label for="adopt_gender_pref" class="block font-semibold text-slate-700 mb-1">Gender Preference</label>
+                <select id="adopt_gender_pref" name="adopt_gender_pref" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="No Preference">No Preference / Either</option>
                   <option value="Male">Male</option>
                   <option value="Female">Female</option>
                 </select>
               </div>
               <div class="sm:col-span-2">
-                <label class="block font-semibold text-slate-700 mb-1">Primary Reason for Adopting *</label>
+                <label for="adopt_reason" class="block font-semibold text-slate-700 mb-1">Primary Reason for Adopting *</label>
                 <select name="adopt_reason" id="adopt_reason" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="Family Companion">Family Companion &amp; Indoor Pet</option>
                   <option value="Companion for Another Pet">Companion for Another Pet</option>
@@ -1126,13 +1100,13 @@
                   <option value="Other">Other</option>
                 </select>
                 <div id="adopt_reason_other_wrap" class="mt-2">
-                  <label class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input type="text" name="adopt_reason_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  <label for="adopt_reason_other" class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
+                  <input id="adopt_reason_other" type="text" name="adopt_reason_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
                 </div>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Preferred Age / Energy Level</label>
-                <select name="adopt_age_energy" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                <label for="adopt_age_energy" class="block font-semibold text-slate-700 mb-1">Preferred Age / Energy Level</label>
+                <select id="adopt_age_energy" name="adopt_age_energy" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="Any Age / Flexible">Any Age / Flexible</option>
                   <option value="Puppy / Kitten">Puppy / Kitten (Active)</option>
                   <option value="Young Adult (1-4 yrs)">Young Adult (1-4 yrs)</option>
@@ -1150,32 +1124,32 @@
             </h4>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Full Legal Name *</label>
-                <input type="text" name="adopt_name" autocomplete="name" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Jane Doe" />
+                <label for="adopt_name" class="block font-semibold text-slate-700 mb-1">Full Legal Name *</label>
+                <input id="adopt_name" type="text" name="adopt_name" autocomplete="name" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Jane Doe" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Date of Birth &amp; Age *</label>
-                <input type="text" name="adopt_age_dob" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="MM/DD/YYYY" />
+                <label for="adopt_age_dob" class="block font-semibold text-slate-700 mb-1">Date of Birth &amp; Age *</label>
+                <input id="adopt_age_dob" type="text" name="adopt_age_dob" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="MM/DD/YYYY" />
                 <p class="text-[11px] text-slate-500 mt-1">Valid government-issued photo ID required at trial/finalization.</p>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Phone Number *</label>
-                <input type="tel" name="adopt_phone" autocomplete="tel" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="(229) 000-0000" />
+                <label for="adopt_phone" class="block font-semibold text-slate-700 mb-1">Phone Number *</label>
+                <input id="adopt_phone" type="tel" name="adopt_phone" autocomplete="tel" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="(229) 000-0000" />
               </div>
               <div class="lg:col-span-2">
-                <label class="block font-semibold text-slate-700 mb-1">Email Address *</label>
-                <input type="email" name="adopt_email" autocomplete="email" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="jane@example.com" />
+                <label for="adopt_email" class="block font-semibold text-slate-700 mb-1">Email Address *</label>
+                <input id="adopt_email" type="email" name="adopt_email" autocomplete="email" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="jane@example.com" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">How Long at Current Address *</label>
-                <input type="text" name="adopt_residence_duration" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 3 years, 6 months" />
+                <label for="adopt_residence_duration" class="block font-semibold text-slate-700 mb-1">How Long at Current Address *</label>
+                <input id="adopt_residence_duration" type="text" name="adopt_residence_duration" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 3 years, 6 months" />
               </div>
               <div class="sm:col-span-2 lg:col-span-3">
-                <label class="block font-semibold text-slate-700 mb-1">Physical Residential Address *</label>
-                <input type="text" name="adopt_address" autocomplete="street-address" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Street Address, City, State, Zip" />
+                <label for="adopt_address" class="block font-semibold text-slate-700 mb-1">Physical Residential Address *</label>
+                <input id="adopt_address" type="text" name="adopt_address" autocomplete="street-address" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Street Address, City, State, Zip" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Living Situation *</label>
+                <label for="adopt_household_type" class="block font-semibold text-slate-700 mb-1">Living Situation *</label>
                 <select name="adopt_household_type" id="adopt_household_type" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="" disabled selected>-- Select Living Situation --</option>
                   <option value="Live Alone">Live Alone</option>
@@ -1184,44 +1158,44 @@
                   <option value="Other">Other</option>
                 </select>
                 <div id="adopt_household_type_other_wrap" class="mt-2">
-                  <label class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input type="text" name="adopt_household_type_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  <label for="adopt_household_type_other" class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
+                  <input id="adopt_household_type_other" type="text" name="adopt_household_type_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
                 </div>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Number of Adults in Home *</label>
-                <input type="text" name="adopt_adults_count" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 2 adults" />
+                <label for="adopt_adults_count" class="block font-semibold text-slate-700 mb-1">Number of Adults in Home *</label>
+                <input id="adopt_adults_count" type="text" name="adopt_adults_count" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 2 adults" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Children in Home &amp; Ages (if any)</label>
-                <input type="text" name="adopt_children" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. None, or Ages 8 and 11" />
+                <label for="adopt_children" class="block font-semibold text-slate-700 mb-1">Children in Home &amp; Ages (if any)</label>
+                <input id="adopt_children" type="text" name="adopt_children" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. None, or Ages 8 and 11" />
                 <div class="mt-1.5 p-2.5 rounded-lg bg-teal-50/70 border border-teal-200 text-[11px] text-dareTeal-900 leading-snug space-y-1">
                   <p><strong>Age-Appropriate Matching for Children:</strong> We carefully match the right pet for families with children. For safety reasons, D.A.R.E. does not adopt dogs weighing under 6 lbs or puppies under 6 months old to families with children under 6 years old.</p>
                   <p class="text-slate-600">Toy and small breeds (Chihuahuas, Yorkies, Shih Tzus, etc.) require children in the home to be 8–10+ years old.</p>
                 </div>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Any Pet Allergies in Household? *</label>
-                <select name="adopt_allergies" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                <label for="adopt_allergies" class="block font-semibold text-slate-700 mb-1">Any Pet Allergies in Household? *</label>
+                <select id="adopt_allergies" name="adopt_allergies" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="No">No</option>
                   <option value="Yes">Yes</option>
                   <option value="Yes, but under control.">Yes, but under control.</option>
                 </select>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Household in Full Agreement of Adopting a Pet? *</label>
-                <select name="adopt_household_agreement" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                <label for="adopt_household_agreement" class="block font-semibold text-slate-700 mb-1">Household in Full Agreement of Adopting a Pet? *</label>
+                <select id="adopt_household_agreement" name="adopt_household_agreement" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="Yes">Yes, all members agree</option>
                   <option value="No">No</option>
                 </select>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Prior Rescue/Shelter Adoption?</label>
-                <input type="text" name="adopt_prior_adoption" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="No, or Name of Rescue/Shelter" />
+                <label for="adopt_prior_adoption" class="block font-semibold text-slate-700 mb-1">Prior Rescue/Shelter Adoption?</label>
+                <input id="adopt_prior_adoption" type="text" name="adopt_prior_adoption" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="No, or Name of Rescue/Shelter" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Agree to Home Visit (In-Person/Virtual)? *</label>
-                <select name="adopt_home_visit_agree" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                <label for="adopt_home_visit_agree" class="block font-semibold text-slate-700 mb-1">Agree to Home Visit (In-Person/Virtual)? *</label>
+                <select id="adopt_home_visit_agree" name="adopt_home_visit_agree" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="Yes">Yes, I agree</option>
                   <option value="No">No</option>
                 </select>
@@ -1236,7 +1210,7 @@
             </h4>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Housing Type *</label>
+                <label for="adopt_home_type" class="block font-semibold text-slate-700 mb-1">Housing Type *</label>
                 <select name="adopt_home_type" id="adopt_home_type" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="Single Family House">Single Family House</option>
                   <option value="Townhouse / Condo">Townhouse / Condo</option>
@@ -1245,12 +1219,12 @@
                   <option value="Other">Other</option>
                 </select>
                 <div id="adopt_home_type_other_wrap" class="mt-2">
-                  <label class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input type="text" name="adopt_home_type_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  <label for="adopt_home_type_other" class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
+                  <input id="adopt_home_type_other" type="text" name="adopt_home_type_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
                 </div>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Own or Rent? *</label>
+                <label for="adopt_own_rent" class="block font-semibold text-slate-700 mb-1">Own or Rent? *</label>
                 <select name="adopt_own_rent" id="adopt_own_rent" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="Own">Own Home</option>
                   <option value="Rent">Rent</option>
@@ -1258,17 +1232,17 @@
                   <option value="Other">Other</option>
                 </select>
                 <div id="adopt_own_rent_other_wrap" class="mt-2">
-                  <label class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input type="text" name="adopt_own_rent_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  <label for="adopt_own_rent_other" class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
+                  <input id="adopt_own_rent_other" type="text" name="adopt_own_rent_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
                 </div>
               </div>
               <div class="sm:col-span-2">
-                <label class="block font-semibold text-slate-700 mb-1">Landlord Name, Phone &amp; Pet Policy (If Renting)</label>
-                <input type="text" name="adopt_landlord" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Landlord name, phone, deposit status &amp; any breed/weight limits" />
+                <label for="adopt_landlord" class="block font-semibold text-slate-700 mb-1">Landlord Name, Phone &amp; Pet Policy (If Renting)</label>
+                <input id="adopt_landlord" type="text" name="adopt_landlord" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Landlord name, phone, deposit status &amp; any breed/weight limits" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Yard Fence Status</label>
-                <select name="adopt_fence_status" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                <label for="adopt_fence_status" class="block font-semibold text-slate-700 mb-1">Yard Fence Status</label>
+                <select id="adopt_fence_status" name="adopt_fence_status" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="Fully Fenced Yard">Fully Fenced Yard</option>
                   <option value="Partially Fenced Yard">Partially Fenced Yard</option>
                   <option value="No Fence / Leash Walk Only">No Fence (Leash Walk Only)</option>
@@ -1276,18 +1250,18 @@
                 </select>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Fence Type &amp; Height (if fenced)</label>
-                <input type="text" name="adopt_fence" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 6ft Privacy Wood, Chain link" />
+                <label for="adopt_fence" class="block font-semibold text-slate-700 mb-1">Fence Type &amp; Height (if fenced)</label>
+                <input id="adopt_fence" type="text" name="adopt_fence" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 6ft Privacy Wood, Chain link" />
               </div>
               <div class="sm:col-span-3 p-3.5 rounded-xl bg-teal-50 border border-teal-200 text-teal-950 text-xs leading-relaxed">
                 <strong>Fencing &amp; Living Note:</strong> For pet safety, D.A.R.E. does not place dogs in homes utilizing electric, underground, or invisible shock fencing. All pets are companion family members and must live inside the home. Most dogs will require a fenced-in yard for their safety. Although dogs are required to be house pets, they still need plenty of outside time for potty, play &amp; exercise.
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Hours Pet Alone Daily *</label>
-                <input type="text" name="adopt_hours_alone" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 4-6 hours" />
+                <label for="adopt_hours_alone" class="block font-semibold text-slate-700 mb-1">Hours Pet Alone Daily *</label>
+                <input id="adopt_hours_alone" type="text" name="adopt_hours_alone" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 4-6 hours" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Where Kept When Home Alone? *</label>
+                <label for="adopt_day_location" class="block font-semibold text-slate-700 mb-1">Where Kept When Home Alone? *</label>
                 <select name="adopt_day_location" id="adopt_day_location" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="Inside Free Roam">Inside - Free Roam of House</option>
                   <option value="Inside Crated">Inside - Crated</option>
@@ -1297,30 +1271,30 @@
                   <option value="Other">Other</option>
                 </select>
                 <div id="adopt_day_location_other_wrap" class="mt-2">
-                  <label class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input type="text" name="adopt_day_location_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  <label for="adopt_day_location_other" class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
+                  <input id="adopt_day_location_other" type="text" name="adopt_day_location_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
                 </div>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Where Will Pet Sleep at Night? *</label>
-                <input type="text" name="adopt_night_location" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. In bedroom with family, Crate, Dog bed" />
+                <label for="adopt_night_location" class="block font-semibold text-slate-700 mb-1">Where Will Pet Sleep at Night? *</label>
+                <input id="adopt_night_location" type="text" name="adopt_night_location" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. In bedroom with family, Crate, Dog bed" />
               </div>
               <div class="sm:col-span-3">
-                <label class="block font-semibold text-slate-700 mb-1">Daily Quality Time &amp; Exercise Commitment</label>
-                <input type="text" name="adopt_quality_time" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="How many hours of daily companionship, exercise, leash walks, and play will you provide?" />
+                <label for="adopt_quality_time" class="block font-semibold text-slate-700 mb-1">Daily Quality Time &amp; Exercise Commitment</label>
+                <input id="adopt_quality_time" type="text" name="adopt_quality_time" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="How many hours of daily companionship, exercise, leash walks, and play will you provide?" />
               </div>
               <div class="sm:col-span-3">
-                <label class="block font-semibold text-slate-700 mb-1">Plan if You Ever Move to a Residence with Pet Restrictions</label>
-                <input type="text" name="adopt_move_plan" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. I only choose pet-friendly housing; pet stays with me for life" />
+                <label for="adopt_move_plan" class="block font-semibold text-slate-700 mb-1">Plan if You Ever Move to a Residence with Pet Restrictions</label>
+                <input id="adopt_move_plan" type="text" name="adopt_move_plan" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. I only choose pet-friendly housing; pet stays with me for life" />
               </div>
               <div class="sm:col-span-3 grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">For Dog Applicants: Daily Exercise Routine</label>
-                  <input type="text" name="adopt_dog_exercise_plan" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 2-3 daily neighborhood leash walks, fetch in yard (or N/A)" />
+                  <label for="adopt_dog_exercise_plan" class="block font-semibold text-slate-700 mb-1">For Dog Applicants: Daily Exercise Routine</label>
+                  <input id="adopt_dog_exercise_plan" type="text" name="adopt_dog_exercise_plan" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 2-3 daily neighborhood leash walks, fetch in yard (or N/A)" />
                 </div>
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">For Cat Applicants: Strictly Indoor &amp; Declaw Policy</label>
-                  <select name="adopt_cat_indoor_declaw" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                  <label for="adopt_cat_indoor_declaw" class="block font-semibold text-slate-700 mb-1">For Cat Applicants: Strictly Indoor &amp; Declaw Policy</label>
+                  <select id="adopt_cat_indoor_declaw" name="adopt_cat_indoor_declaw" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                     <option value="Strictly Indoors / Will NOT Declaw">Strictly Indoors • Will NOT Declaw (D.A.R.E. Standard)</option>
                     <option value="Indoor/Outdoor">Indoor / Outdoor</option>
                     <option value="Not Applicable (Adopting Dog)">Not Applicable (Adopting Dog)</option>
@@ -1341,24 +1315,24 @@
               </p>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">Secondary Caregiver Full Name</label>
-                  <input type="text" name="adopt_caregiver_name" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Full name of backup caregiver" />
+                  <label for="adopt_caregiver_name" class="block font-semibold text-slate-700 mb-1">Secondary Caregiver Full Name</label>
+                  <input id="adopt_caregiver_name" type="text" name="adopt_caregiver_name" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Full name of backup caregiver" />
                 </div>
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">Caregiver Phone Number</label>
-                  <input type="tel" name="adopt_caregiver_phone" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="(229) 000-0000" />
+                  <label for="adopt_caregiver_phone" class="block font-semibold text-slate-700 mb-1">Caregiver Phone Number</label>
+                  <input id="adopt_caregiver_phone" type="tel" name="adopt_caregiver_phone" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="(229) 000-0000" />
                 </div>
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">Relationship to Applicant</label>
-                  <input type="text" name="adopt_caregiver_rel" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="e.g. Parent, Sibling, Trusted Friend" />
+                  <label for="adopt_caregiver_rel" class="block font-semibold text-slate-700 mb-1">Relationship to Applicant</label>
+                  <input id="adopt_caregiver_rel" type="text" name="adopt_caregiver_rel" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="e.g. Parent, Sibling, Trusted Friend" />
                 </div>
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">Caregiver Physical Address &amp; Email</label>
-                  <input type="text" name="adopt_caregiver_address" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Physical Address, City, State, Email" />
+                  <label for="adopt_caregiver_address" class="block font-semibold text-slate-700 mb-1">Caregiver Physical Address &amp; Email</label>
+                  <input id="adopt_caregiver_address" type="text" name="adopt_caregiver_address" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Physical Address, City, State, Email" />
                 </div>
                 <div class="sm:col-span-2">
-                  <label class="block font-semibold text-slate-700 mb-1">Vacation &amp; Travel Arrangements</label>
-                  <input type="text" name="adopt_vacation_care" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Who will care for this pet when you travel, go on vacation, or in an emergency? (e.g. Secondary caregiver, pet sitter, boarding clinic)" />
+                  <label for="adopt_vacation_care" class="block font-semibold text-slate-700 mb-1">Vacation &amp; Travel Arrangements</label>
+                  <input id="adopt_vacation_care" type="text" name="adopt_vacation_care" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Who will care for this pet when you travel, go on vacation, or in an emergency? (e.g. Secondary caregiver, pet sitter, boarding clinic)" />
                 </div>
                 <div class="sm:col-span-2">
                   <label class="flex items-start gap-2 text-xs text-slate-700 font-medium">
@@ -1380,16 +1354,16 @@
                   <input type="text" name="adopt_caregiver_distance" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="e.g. 10 minutes away, Same town" />
                 </div>
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">2. How often do they interact with your pet/pets?</label>
-                  <input type="text" name="adopt_caregiver_interaction" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="e.g. Weekly visits, Frequently" />
+                  <label for="adopt_caregiver_interaction" class="block font-semibold text-slate-700 mb-1">2. How often do they interact with your pet/pets?</label>
+                  <input id="adopt_caregiver_interaction" type="text" name="adopt_caregiver_interaction" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="e.g. Weekly visits, Frequently" />
                 </div>
                 <div class="sm:col-span-2">
-                  <label class="block font-semibold text-slate-700 mb-1">3. Has your secondary caregiver fully agreed to take full-term custody of your pet if you are sent away for work or a medical emergency, or are they just an emergency contact?</label>
-                  <input type="text" name="adopt_caregiver_full_custody" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Please explain their level of commitment" />
+                  <label for="adopt_caregiver_full_custody" class="block font-semibold text-slate-700 mb-1">3. Has your secondary caregiver fully agreed to take full-term custody of your pet if you are sent away for work or a medical emergency, or are they just an emergency contact?</label>
+                  <input id="adopt_caregiver_full_custody" type="text" name="adopt_caregiver_full_custody" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Please explain their level of commitment" />
                 </div>
                 <div class="sm:col-span-2">
-                  <label class="block font-semibold text-slate-700 mb-1">4. If your secondary caregiver's housing situation changes and they can no longer be your back-up, what is your next plan of action to keep your pet safe?</label>
-                  <input type="text" name="adopt_caregiver_backup_plan" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain your backup plan if your secondary caregiver is unavailable" />
+                  <label for="adopt_caregiver_backup_plan" class="block font-semibold text-slate-700 mb-1">4. If your secondary caregiver's housing situation changes and they can no longer be your back-up, what is your next plan of action to keep your pet safe?</label>
+                  <input id="adopt_caregiver_backup_plan" type="text" name="adopt_caregiver_backup_plan" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain your backup plan if your secondary caregiver is unavailable" />
                 </div>
               </div>
             </div>
@@ -1401,16 +1375,16 @@
               </h5>
               <div class="space-y-3">
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">1. Walk us through a typical workday. How many hours will the pet be alone, and what is your plan for midday bathroom breaks or exercise? *</label>
-                  <textarea name="adopt_workday_plan" rows="2" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Describe your typical workday schedule and midday break/exercise plan..."></textarea>
+                  <label for="adopt_workday_plan" class="block font-semibold text-slate-700 mb-1">1. Walk us through a typical workday. How many hours will the pet be alone, and what is your plan for midday bathroom breaks or exercise? *</label>
+                  <textarea id="adopt_workday_plan" name="adopt_workday_plan" rows="2" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Describe your typical workday schedule and midday break/exercise plan..."></textarea>
                 </div>
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">2. If you get stuck at work late, called into an unexpected mandatory meeting, or have to travel for a few days on short notice, who is the specific person you will call to step in and care for your pet? *</label>
-                  <input type="text" name="adopt_short_notice_person" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Name and relationship of the specific person you will call" />
+                  <label for="adopt_short_notice_person" class="block font-semibold text-slate-700 mb-1">2. If you get stuck at work late, called into an unexpected mandatory meeting, or have to travel for a few days on short notice, who is the specific person you will call to step in and care for your pet? *</label>
+                  <input id="adopt_short_notice_person" type="text" name="adopt_short_notice_person" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Name and relationship of the specific person you will call" />
                 </div>
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">3. Have you looked into the cost and availability of local dog walkers, pet sitters, or boarding facilities nearby? Do you have room in your budget for these services if needed?</label>
-                  <input type="text" name="adopt_pet_services_budget" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Yes / Explain local options and budget readiness" />
+                  <label for="adopt_pet_services_budget" class="block font-semibold text-slate-700 mb-1">3. Have you looked into the cost and availability of local dog walkers, pet sitters, or boarding facilities nearby? Do you have room in your budget for these services if needed?</label>
+                  <input id="adopt_pet_services_budget" type="text" name="adopt_pet_services_budget" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Yes / Explain local options and budget readiness" />
                 </div>
               </div>
             </div>
@@ -1422,16 +1396,16 @@
               </h5>
               <div class="space-y-3">
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">1. Where do you see yourself living in the next 2-3 years? If your job or personal life requires you to move across the country or overseas, what steps will you take to ensure this pet comes with you? Have you looked into the cost associated with that?</label>
-                  <textarea name="adopt_relocation_steps" rows="2" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain your 2-3 year living plans and steps/costs to bring your pet if relocating..."></textarea>
+                  <label for="adopt_relocation_steps" class="block font-semibold text-slate-700 mb-1">1. Where do you see yourself living in the next 2-3 years? If your job or personal life requires you to move across the country or overseas, what steps will you take to ensure this pet comes with you? Have you looked into the cost associated with that?</label>
+                  <textarea id="adopt_relocation_steps" name="adopt_relocation_steps" rows="2" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain your 2-3 year living plans and steps/costs to bring your pet if relocating..."></textarea>
                 </div>
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">2. Are you familiar with breed bans or size restrictions common in rental housing or community associations? If you have to move, how will you handle finding a pet-friendly home?</label>
-                  <input type="text" name="adopt_breed_size_restrictions" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain how you will ensure pet-friendly housing" />
+                  <label for="adopt_breed_size_restrictions" class="block font-semibold text-slate-700 mb-1">2. Are you familiar with breed bans or size restrictions common in rental housing or community associations? If you have to move, how will you handle finding a pet-friendly home?</label>
+                  <input id="adopt_breed_size_restrictions" type="text" name="adopt_breed_size_restrictions" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain how you will ensure pet-friendly housing" />
                 </div>
                 <div>
-                  <label class="block font-semibold text-slate-700 mb-1">3. If you are ever required to move somewhere that absolutely does not allow pets, or if you face an extended transition period where you can't have animals, what is your back-up plan for your pet?</label>
-                  <input type="text" name="adopt_no_pet_housing_backup" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain your back-up plan during housing transitions" />
+                  <label for="adopt_no_pet_housing_backup" class="block font-semibold text-slate-700 mb-1">3. If you are ever required to move somewhere that absolutely does not allow pets, or if you face an extended transition period where you can't have animals, what is your back-up plan for your pet?</label>
+                  <input id="adopt_no_pet_housing_backup" type="text" name="adopt_no_pet_housing_backup" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Explain your back-up plan during housing transitions" />
                 </div>
               </div>
             </div>
@@ -1442,8 +1416,8 @@
                 Illness or Other Tragedy
               </h5>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">1. If something should happen to you, such as a debilitating illness, car accident, etc., do you have a plan in place for your pet? Please explain in detail.</label>
-                <textarea name="adopt_tragedy_plan" rows="2" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Please explain your long-term emergency/tragedy care plan in detail..."></textarea>
+                <label for="adopt_tragedy_plan" class="block font-semibold text-slate-700 mb-1">1. If something should happen to you, such as a debilitating illness, car accident, etc., do you have a plan in place for your pet? Please explain in detail.</label>
+                <textarea id="adopt_tragedy_plan" name="adopt_tragedy_plan" rows="2" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none bg-white" placeholder="Please explain your long-term emergency/tragedy care plan in detail..."></textarea>
               </div>
             </div>
           </div>
@@ -1458,31 +1432,31 @@
             </p>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               <div class="sm:col-span-2 lg:col-span-3">
-                <label class="block font-semibold text-slate-700 mb-1">List All Current Pets (Breed, Age, Spayed/Neutered?, On HW Prevention?)</label>
-                <textarea name="adopt_current_pets" rows="2" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="List all pets currently living in your home, their breed, age, spay/neuter status, and heartworm prevention status (or write 'None')."></textarea>
+                <label for="adopt_current_pets" class="block font-semibold text-slate-700 mb-1">List All Current Pets (Breed, Age, Spayed/Neutered?, On HW Prevention?)</label>
+                <textarea id="adopt_current_pets" name="adopt_current_pets" rows="2" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="List all pets currently living in your home, their breed, age, spay/neuter status, and heartworm prevention status (or write 'None')."></textarea>
               </div>
               <div class="sm:col-span-2 lg:col-span-3">
-                <label class="block font-semibold text-slate-700 mb-1">Pets Owned in Past 15 Years — Were they spayed/neutered, on monthly heartworm prevention, and where are they now? *</label>
-                <textarea name="adopt_past_pets" rows="3" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="List all pets owned in the past 15 years: Were they spayed/neutered? Were they on monthly heartworm prevention? Where are they now? (If first time owner, write 'First time owner')."></textarea>
+                <label for="adopt_past_pets" class="block font-semibold text-slate-700 mb-1">Pets Owned in Past 15 Years — Were they spayed/neutered, on monthly heartworm prevention, and where are they now? *</label>
+                <textarea id="adopt_past_pets" name="adopt_past_pets" rows="3" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="List all pets owned in the past 15 years: Were they spayed/neutered? Were they on monthly heartworm prevention? Where are they now? (If first time owner, write 'First time owner')."></textarea>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Current/Primary Vet Clinic Name *</label>
-                <input type="text" name="adopt_vet_clinic" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Baytree Animal Hospital" />
+                <label for="adopt_vet_clinic" class="block font-semibold text-slate-700 mb-1">Current/Primary Vet Clinic Name *</label>
+                <input id="adopt_vet_clinic" type="text" name="adopt_vet_clinic" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Baytree Animal Hospital" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Vet Clinic Phone Number *</label>
-                <input type="tel" name="adopt_vet_phone" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="(229) 000-0000" />
+                <label for="adopt_vet_phone" class="block font-semibold text-slate-700 mb-1">Vet Clinic Phone Number *</label>
+                <input id="adopt_vet_phone" type="tel" name="adopt_vet_phone" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="(229) 000-0000" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Years with This Clinic</label>
-                <input type="text" name="adopt_vet_years" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 5 years" />
+                <label for="adopt_vet_years" class="block font-semibold text-slate-700 mb-1">Years with This Clinic</label>
+                <input id="adopt_vet_years" type="text" name="adopt_vet_years" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 5 years" />
               </div>
               <div class="sm:col-span-2 lg:col-span-3">
-                <label class="block font-semibold text-slate-700 mb-1">Account Holder Name on Vet File *</label>
-                <input type="text" name="adopt_vet_account" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Exact name records are filed under" />
+                <label for="adopt_vet_account" class="block font-semibold text-slate-700 mb-1">Account Holder Name on Vet File *</label>
+                <input id="adopt_vet_account" type="text" name="adopt_vet_account" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Exact name records are filed under" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">All Pets Spayed/Neutered? *</label>
+                <label for="adopt_pets_spayed_neutered" class="block font-semibold text-slate-700 mb-1">All Pets Spayed/Neutered? *</label>
                 <select name="adopt_pets_spayed_neutered" id="adopt_pets_spayed_neutered" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
                   <option value="Yes">Yes, 100% of pets</option>
                   <option value="Some were and some weren't">Some were &amp; some weren't (Please explain below)</option>
@@ -1490,21 +1464,21 @@
                   <option value="First-Time Owner">First-Time Pet Owner</option>
                 </select>
                 <div id="adopt_pets_spayed_explain_wrap" class="mt-2">
-                  <label class="block text-xs font-semibold text-slate-600 mb-1">If "some were &amp; some weren't," please explain:</label>
-                  <input type="text" name="adopt_pets_spayed_explain" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If &quot;some were &amp; some weren't,&quot; please explain..." />
+                  <label for="adopt_pets_spayed_explain" class="block text-xs font-semibold text-slate-600 mb-1">If "some were &amp; some weren't," please explain:</label>
+                  <input id="adopt_pets_spayed_explain" type="text" name="adopt_pets_spayed_explain" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If &quot;some were &amp; some weren't,&quot; please explain..." />
                 </div>
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Heartworm Prevention Brand *</label>
-                <input type="text" name="adopt_hw_brand" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Heartgard, Simparica Trio, or N/A" />
+                <label for="adopt_hw_brand" class="block font-semibold text-slate-700 mb-1">Heartworm Prevention Brand *</label>
+                <input id="adopt_hw_brand" type="text" name="adopt_hw_brand" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Heartgard, Simparica Trio, or N/A" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1">Flea &amp; Tick Prevention Brand</label>
-                <input type="text" name="adopt_flea_brand" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. NexGard, Bravecto, Revolution" />
+                <label for="adopt_flea_brand" class="block font-semibold text-slate-700 mb-1">Flea &amp; Tick Prevention Brand</label>
+                <input id="adopt_flea_brand" type="text" name="adopt_flea_brand" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. NexGard, Bravecto, Revolution" />
               </div>
               <div class="sm:col-span-2 lg:col-span-3">
-                <label class="block font-semibold text-slate-700 mb-1">Have You Ever Surrendered, Rehomed, or Given Away a Pet? *</label>
-                <input type="text" name="adopt_surrender_history" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="No, or please explain circumstance fully" />
+                <label for="adopt_surrender_history" class="block font-semibold text-slate-700 mb-1">Have You Ever Surrendered, Rehomed, or Given Away a Pet? *</label>
+                <input id="adopt_surrender_history" type="text" name="adopt_surrender_history" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="No, or please explain circumstance fully" />
               </div>
               <div class="sm:col-span-2 lg:col-span-3">
                 <div class="p-3.5 rounded-xl bg-teal-50 border border-teal-200 text-teal-950 text-xs flex items-start gap-2">
@@ -1531,8 +1505,8 @@
                 <input type="checkbox" required class="mt-0.5 rounded text-dareTeal-600 focus:ring-dareTeal-500" />
                 <span>I authorize D.A.R.E. Animal Rescue to contact my veterinarian, landlord, and employer. I understand that all pets must be kept primarily indoors as companion family members.</span>
               </label>
-              <label class="flex items-start gap-2.5 text-xs text-slate-600">
-                <input type="checkbox" required class="mt-0.5 rounded text-dareTeal-600 focus:ring-dareTeal-500" />
+              <label id="adopt_fee_cert_wrap" class="flex items-start gap-2.5 text-xs text-slate-600">
+                <input id="adopt_fee_cert_checkbox" type="checkbox" required class="mt-0.5 rounded text-dareTeal-600 focus:ring-dareTeal-500" />
                 <span>I understand and agree to the mandatory 2-week trial period prior to finalizing the adoption contract, followed by the flat $100 adoption fee.</span>
               </label>
               <label class="flex items-start gap-2.5 text-xs text-slate-600">
@@ -1548,8 +1522,8 @@
                 <input type="text" name="adopt_signature" autocomplete="off" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none font-medium" placeholder="Jane Doe" />
               </div>
               <div>
-                <label class="block font-semibold text-slate-700 mb-1 text-xs">Date *</label>
-                <input type="text" name="adopt_signature_date" autocomplete="off" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="MM/DD/YYYY" />
+                <label for="adopt_signature_date" class="block font-semibold text-slate-700 mb-1 text-xs">Date *</label>
+                <input id="adopt_signature_date" type="text" name="adopt_signature_date" autocomplete="off" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="MM/DD/YYYY" />
               </div>
             </div>
 
@@ -1576,7 +1550,7 @@
   <!-- ================================================================= -->
   <!-- MODAL 4: REHOMING YOUR PET                                        -->
   <!-- ================================================================= -->
-  <div id="rehomingModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="rehomingModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8">
       
       <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
@@ -1648,7 +1622,7 @@
   <!-- ================================================================= -->
   <!-- MODAL: LOST & FOUND PETS / WILDLIFE                               -->
   <!-- ================================================================= -->
-  <div id="lostFoundModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="lostFoundModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8">
       
       <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
@@ -1800,7 +1774,7 @@
   <!-- ================================================================= -->
   <!-- MODAL 6: LOW COST SPAY / NEUTER                                   -->
   <!-- ================================================================= -->
-  <div id="spayNeuterModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="spayNeuterModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8">
       
       <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
@@ -1812,7 +1786,7 @@
       </div>
 
       <div class="mb-6 rounded-3xl overflow-hidden border border-slate-200 bg-slate-100 shadow-sm">
-        <img src="low cost spay neuter/spay-neuter.jpg" alt="Low Cost Spay / Neuter — Preventing Pet Overpopulation" class="w-full h-80 sm:h-96 object-cover object-center" />
+        <img  alt="Low Cost Spay / Neuter — Preventing Pet Overpopulation" class="w-full h-80 sm:h-96 object-cover object-center" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="low cost spay neuter/spay-neuter.jpg" decoding="async">
       </div>
 
       <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
@@ -1865,7 +1839,7 @@
   <!-- ================================================================= -->
   <!-- MODAL 7: REPORT ANIMAL CRUELTY & NEGLECT                          -->
   <!-- ================================================================= -->
-  <div id="crueltyModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="crueltyModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8">
       
       <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
@@ -1877,7 +1851,7 @@
       </div>
 
       <div class="mb-6 rounded-3xl overflow-hidden border border-slate-200 bg-slate-100 shadow-sm">
-        <img src="animal-cruelty-neglect-v2.jpg" alt="Report Animal Cruelty and Neglect — Chained and neglected dog needing help" class="w-full h-64 sm:h-80 object-cover object-center" />
+        <img  alt="Report Animal Cruelty and Neglect — Chained and neglected dog needing help" class="w-full h-64 sm:h-80 object-cover object-center" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="animal-cruelty-neglect-v2.jpg" decoding="async">
       </div>
 
       <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
@@ -1934,7 +1908,7 @@
   <!-- ================================================================= -->
   <!-- MODAL 8: SENIOR RESIDENTS PICTURE GALLERY (PAGE 9)                -->
   <!-- ================================================================= -->
-  <div id="seniorPicturesModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="seniorPicturesModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8">
       
       <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
@@ -1951,7 +1925,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-start">
           <div class="rounded-3xl overflow-hidden border border-slate-200 bg-slate-50 shadow-sm flex flex-col">
             <div class="aspect-[4/5] w-full overflow-hidden bg-slate-200">
-              <img src="senior pet pictures/izzy.jpg" alt="Izzy — D.A.R.E. Golden Years Senior Resident" class="w-full h-full object-cover object-center" />
+              <img  alt="Izzy — D.A.R.E. Golden Years Senior Resident" class="w-full h-full object-cover object-center" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/izzy.jpg" decoding="async">
             </div>
             <div class="p-4 sm:p-5 text-center">
               <span class="inline-block px-3 py-0.5 rounded-full bg-teal-100 text-dareTeal-800 text-[11px] font-bold uppercase tracking-wider mb-1">Golden Years Resident</span>
@@ -1965,20 +1939,20 @@
           <!-- Micki (3 Photos) -->
           <div class="rounded-3xl overflow-hidden border border-slate-200 bg-slate-50 shadow-sm flex flex-col">
             <div onclick="switchPetPhoto('micki', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="micki-main-img" src="senior pet pictures/micki-1.jpg" alt="Micki — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="micki-main-img"  alt="Micki — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/micki-1.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="micki-photo-counter">
                 Photo 1 of 3
               </div>
             </div>
             <div class="flex items-center justify-center gap-2.5 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('micki', 0)" id="micki-thumb-0" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="senior pet pictures/micki-1.jpg" alt="Micki photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Micki photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/micki-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('micki', 1)" id="micki-thumb-1" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="senior pet pictures/micki-2.jpg" alt="Micki photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Micki photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/micki-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('micki', 2)" id="micki-thumb-2" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="senior pet pictures/micki.jpg" alt="Micki photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Micki photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/micki.jpg" decoding="async">
               </button>
             </div>
             <div class="p-4 sm:p-5 text-center">
@@ -1992,7 +1966,7 @@
 
           <div class="rounded-3xl overflow-hidden border border-slate-200 bg-slate-50 shadow-sm flex flex-col">
             <div class="aspect-[4/5] w-full overflow-hidden bg-slate-200">
-              <img src="senior pet pictures/walter.jpg" alt="Walter — D.A.R.E. Golden Years Senior Resident" class="w-full h-full object-cover object-center" />
+              <img  alt="Walter — D.A.R.E. Golden Years Senior Resident" class="w-full h-full object-cover object-center" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/walter.jpg" decoding="async">
             </div>
             <div class="p-4 sm:p-5 text-center">
               <span class="inline-block px-3 py-0.5 rounded-full bg-teal-100 text-dareTeal-800 text-[11px] font-bold uppercase tracking-wider mb-1">Golden Years Resident</span>
@@ -2006,20 +1980,20 @@
           <!-- Brody (3 Photos) -->
           <div class="rounded-3xl overflow-hidden border border-slate-200 bg-slate-50 shadow-sm flex flex-col">
             <div onclick="switchPetPhoto('brody', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="brody-main-img" src="senior pet pictures/brody-2.jpg" alt="Brody — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="brody-main-img"  alt="Brody — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/brody-2.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="brody-photo-counter">
                 Photo 1 of 3
               </div>
             </div>
             <div class="flex items-center justify-center gap-2.5 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('brody', 0)" id="brody-thumb-0" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="senior pet pictures/brody-2.jpg" alt="Brody photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Brody photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/brody-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('brody', 1)" id="brody-thumb-1" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="senior pet pictures/brody-1.jpg" alt="Brody photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Brody photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/brody-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('brody', 2)" id="brody-thumb-2" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="senior pet pictures/brody-3.jpg" alt="Brody photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Brody photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/brody-3.jpg" decoding="async">
               </button>
             </div>
             <div class="p-4 sm:p-5 text-center">
@@ -2034,23 +2008,23 @@
           <!-- Peyton (4 Photos) -->
           <div class="rounded-3xl overflow-hidden border border-slate-200 bg-slate-50 shadow-sm flex flex-col">
             <div onclick="switchPetPhoto('peyton', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="peyton-main-img" src="senior pet pictures/peyton-1.jpg" alt="Peyton — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="peyton-main-img"  alt="Peyton — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/peyton-1.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="peyton-photo-counter">
                 Photo 1 of 4
               </div>
             </div>
             <div class="flex items-center justify-center gap-2.5 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('peyton', 0)" id="peyton-thumb-0" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="senior pet pictures/peyton-1.jpg" alt="Peyton photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Peyton photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/peyton-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('peyton', 1)" id="peyton-thumb-1" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="senior pet pictures/peyton-3.jpg" alt="Peyton photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Peyton photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/peyton-3.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('peyton', 2)" id="peyton-thumb-2" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="senior pet pictures/peyton-4.jpg" alt="Peyton photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Peyton photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/peyton-4.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('peyton', 3)" id="peyton-thumb-3" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="senior pet pictures/peyton-2.jpg" alt="Peyton photo 4 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Peyton photo 4 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/peyton-2.jpg" decoding="async">
               </button>
             </div>
             <div class="p-4 sm:p-5 text-center">
@@ -2065,20 +2039,20 @@
           <!-- Little Girl (3 Photos) -->
           <div class="rounded-3xl overflow-hidden border border-slate-200 bg-slate-50 shadow-sm flex flex-col">
             <div onclick="switchPetPhoto('littlegirl', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="littlegirl-main-img" src="senior pet pictures/littlegirl-2.jpg" alt="Little Girl — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="littlegirl-main-img"  alt="Little Girl — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/littlegirl-2.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="littlegirl-photo-counter">
                 Photo 1 of 3
               </div>
             </div>
             <div class="flex items-center justify-center gap-2.5 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('littlegirl', 0)" id="littlegirl-thumb-0" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="senior pet pictures/littlegirl-2.jpg" alt="Little Girl photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Little Girl photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/littlegirl-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('littlegirl', 1)" id="littlegirl-thumb-1" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="senior pet pictures/littlegirl-1.jpg" alt="Little Girl photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Little Girl photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/littlegirl-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('littlegirl', 2)" id="littlegirl-thumb-2" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="senior pet pictures/littlegirl-3.jpg" alt="Little Girl photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Little Girl photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/littlegirl-3.jpg" decoding="async">
               </button>
             </div>
             <div class="p-4 sm:p-5 text-center">
@@ -2093,20 +2067,20 @@
           <!-- Seven (3 Photos) -->
           <div class="rounded-3xl overflow-hidden border border-slate-200 bg-slate-50 shadow-sm flex flex-col">
             <div onclick="switchPetPhoto('seven', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="seven-main-img" src="senior pet pictures/seven-3.jpg" alt="Seven — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="seven-main-img"  alt="Seven — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/seven-3.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="seven-photo-counter">
                 Photo 1 of 3
               </div>
             </div>
             <div class="flex items-center justify-center gap-2.5 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('seven', 0)" id="seven-thumb-0" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="senior pet pictures/seven-3.jpg" alt="Seven photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Seven photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/seven-3.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('seven', 1)" id="seven-thumb-1" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="senior pet pictures/seven-1.jpg" alt="Seven photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Seven photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/seven-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('seven', 2)" id="seven-thumb-2" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="senior pet pictures/seven-2.jpg" alt="Seven photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Seven photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="senior pet pictures/seven-2.jpg" decoding="async">
               </button>
             </div>
             <div class="p-4 sm:p-5 text-center">
@@ -2132,12 +2106,12 @@
   <!-- ================================================================= -->
   <!-- MODAL 9: AVAILABLE DOGS FOR ADOPTION                              -->
   <!-- ================================================================= -->
-  <div id="dogsModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="dogsModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8">
       
       <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
         <div class="flex items-center gap-3">
-          <img src="available dogs for adoption/piper-1.jpg" alt="Available Dogs" class="w-11 h-11 rounded-full object-cover border-2 border-teal-200 shadow-sm flex-shrink-0" />
+          <img  alt="Available Dogs" class="w-11 h-11 rounded-full object-cover border-2 border-teal-200 shadow-sm flex-shrink-0" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/piper-1.jpg" decoding="async">
           <div>
             <h3 class="text-xl sm:text-2xl font-black text-slate-900">Available Dogs for Adoption</h3>
             <p class="text-xs text-slate-500">Spayed/Neutered, Vaccinated, Microchipped &amp; Heartworm Tested (Puppies receive age-appropriate shots)</p>
@@ -2152,7 +2126,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPiperPhoto(1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="piper-main-img" src="available dogs for adoption/piper-1.jpg" alt="Meet Piper — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="piper-main-img"  alt="Meet Piper — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/piper-1.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="piper-photo-counter">
                 Photo 1 of 2
               </div>
@@ -2164,10 +2138,10 @@
             <!-- Thumbnail Switcher Bar -->
             <div class="flex items-center justify-center gap-3 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPiperPhoto(0)" id="piper-thumb-0" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available dogs for adoption/piper-1.jpg" alt="Piper cover photo thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Piper cover photo thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/piper-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPiperPhoto(1)" id="piper-thumb-1" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/piper-2.jpg" alt="Piper photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Piper photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/piper-2.jpg" decoding="async">
               </button>
             </div>
 
@@ -2181,7 +2155,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('dogsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Piper', 'Dog / Adult', 'dogsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for Piper
               </button>
             </div>
@@ -2192,7 +2166,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('buddy', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="buddy-main-img" src="available dogs for adoption/buddy-1.jpg" alt="Meet Buddy — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="buddy-main-img"  alt="Meet Buddy — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/buddy-1.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="buddy-photo-counter">
                 Photo 1 of 2
               </div>
@@ -2204,10 +2178,10 @@
             <!-- Thumbnail Switcher Bar -->
             <div class="flex items-center justify-center gap-3 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('buddy', 0)" id="buddy-thumb-0" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available dogs for adoption/buddy-1.jpg" alt="Buddy photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Buddy photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/buddy-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('buddy', 1)" id="buddy-thumb-1" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/buddy-2.jpg" alt="Buddy photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Buddy photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/buddy-2.jpg" decoding="async">
               </button>
             </div>
 
@@ -2235,7 +2209,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('dogsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Buddy', 'Dog / Adult', 'dogsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for Buddy
               </button>
             </div>
@@ -2246,7 +2220,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('nova', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="nova-main-img" src="available dogs for adoption/nova-1.jpg" alt="Meet Nova — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="nova-main-img"  alt="Meet Nova — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/nova-1.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="nova-photo-counter">
                 Photo 1 of 3
               </div>
@@ -2258,13 +2232,13 @@
             <!-- Thumbnail Switcher Bar -->
             <div class="flex items-center justify-center gap-3 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('nova', 0)" id="nova-thumb-0" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available dogs for adoption/nova-1.jpg" alt="Nova photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Nova photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/nova-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('nova', 1)" id="nova-thumb-1" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/nova-2.jpg" alt="Nova photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Nova photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/nova-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('nova', 2)" id="nova-thumb-2" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/nova-3.jpg?v=2" alt="Nova photo 3 thumbnail" class="w-full h-full object-cover object-top" />
+                <img  alt="Nova photo 3 thumbnail" class="w-full h-full object-cover object-top" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/nova-3.jpg?v=2" decoding="async">
               </button>
             </div>
 
@@ -2305,7 +2279,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('dogsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Nova', 'Dog / Adult', 'dogsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for Nova
               </button>
             </div>
@@ -2316,7 +2290,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('gunner', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="gunner-main-img" src="available dogs for adoption/gunner-1.jpg" alt="Meet Gunner — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="gunner-main-img"  alt="Meet Gunner — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/gunner-1.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="gunner-photo-counter">
                 Photo 1 of 3
               </div>
@@ -2328,13 +2302,13 @@
             <!-- Thumbnail Switcher Bar -->
             <div class="flex items-center justify-center gap-3 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('gunner', 0)" id="gunner-thumb-0" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available dogs for adoption/gunner-1.jpg" alt="Gunner photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Gunner photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/gunner-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('gunner', 1)" id="gunner-thumb-1" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/gunner-2.jpg" alt="Gunner photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Gunner photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/gunner-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('gunner', 2)" id="gunner-thumb-2" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/gunner-3.jpg" alt="Gunner photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Gunner photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/gunner-3.jpg" decoding="async">
               </button>
             </div>
 
@@ -2375,7 +2349,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('dogsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Gunner', 'Dog / Adult', 'dogsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for Gunner
               </button>
             </div>
@@ -2386,7 +2360,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('dexter', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="dexter-main-img" src="available dogs for adoption/dexter-1.jpg" alt="Meet Dexter — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="dexter-main-img"  alt="Meet Dexter — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/dexter-1.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="dexter-photo-counter">
                 Photo 1 of 3
               </div>
@@ -2398,13 +2372,13 @@
             <!-- Thumbnail Switcher Bar -->
             <div class="flex items-center justify-center gap-3 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('dexter', 0)" id="dexter-thumb-0" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available dogs for adoption/dexter-1.jpg" alt="Dexter photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Dexter photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/dexter-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('dexter', 1)" id="dexter-thumb-1" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/dexter-2.jpg" alt="Dexter photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Dexter photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/dexter-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('dexter', 2)" id="dexter-thumb-2" class="w-12 h-12 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/dexter-3.jpg" alt="Dexter photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Dexter photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/dexter-3.jpg" decoding="async">
               </button>
             </div>
 
@@ -2442,7 +2416,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('dogsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Dexter', 'Dog / Adult', 'dogsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to Adopt or Foster Dexter
               </button>
             </div>
@@ -2453,7 +2427,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('rockruff', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="rockruff-main-img" src="available dogs for adoption/rockruff-1.jpg" alt="Meet RockRuff (Rocky) — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="rockruff-main-img"  alt="Meet RockRuff (Rocky) — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/rockruff-1.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="rockruff-photo-counter">
                 Photo 1 of 5
               </div>
@@ -2465,19 +2439,19 @@
             <!-- Thumbnail Switcher Bar -->
             <div class="flex items-center justify-center gap-2.5 py-2.5 bg-slate-100 border-b border-slate-200 flex-wrap px-2">
               <button type="button" onclick="setPetPhoto('rockruff', 0)" id="rockruff-thumb-0" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available dogs for adoption/rockruff-1.jpg" alt="RockRuff photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="RockRuff photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/rockruff-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('rockruff', 1)" id="rockruff-thumb-1" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/rockruff-2.jpg" alt="RockRuff photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="RockRuff photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/rockruff-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('rockruff', 2)" id="rockruff-thumb-2" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/rockruff-3.jpg" alt="RockRuff photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="RockRuff photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/rockruff-3.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('rockruff', 3)" id="rockruff-thumb-3" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/rockruff-4.jpg" alt="RockRuff photo 4 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="RockRuff photo 4 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/rockruff-4.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('rockruff', 4)" id="rockruff-thumb-4" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available dogs for adoption/rockruff-5.jpg" alt="RockRuff photo 5 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="RockRuff photo 5 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available dogs for adoption/rockruff-5.jpg" decoding="async">
               </button>
             </div>
 
@@ -2509,7 +2483,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('dogsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('RockRuff (Rocky)', 'Dog / Puppy (up to 1 year)', 'dogsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for RockRuff (Rocky)
               </button>
             </div>
@@ -2533,12 +2507,12 @@
   <!-- ================================================================= -->
   <!-- MODAL 10: AVAILABLE CATS FOR ADOPTION                             -->
   <!-- ================================================================= -->
-  <div id="catsModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="catsModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8">
       
       <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
         <div class="flex items-center gap-3">
-          <img src="available cats for adoption/maple-2.jpg" alt="Available Cats" class="w-11 h-11 rounded-full object-cover border-2 border-teal-200 shadow-sm flex-shrink-0" />
+          <img  alt="Available Cats" class="w-11 h-11 rounded-full object-cover border-2 border-teal-200 shadow-sm flex-shrink-0" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/maple-2.jpg" decoding="async">
           <div>
             <h3 class="text-xl sm:text-2xl font-black text-slate-900">Available Cats for Adoption</h3>
             <p class="text-xs text-slate-500">Fully Vaccinated, Spayed/Neutered, Microchipped &amp; FeLV/FIV Tested</p>
@@ -2553,7 +2527,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('harley', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="harley-main-img" src="available cats for adoption/harley-girl-1.jpg" alt="Meet Harley-Girl — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="harley-main-img"  alt="Meet Harley-Girl — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/harley-girl-1.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="harley-photo-counter">
                 Photo 1 of 2
               </div>
@@ -2563,10 +2537,10 @@
             </div>
             <div class="flex items-center justify-center gap-2.5 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('harley', 0)" id="harley-thumb-0" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available cats for adoption/harley-girl-1.jpg" alt="Harley-Girl photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Harley-Girl photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/harley-girl-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('harley', 1)" id="harley-thumb-1" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/harley-girl-2.jpg" alt="Harley-Girl photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Harley-Girl photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/harley-girl-2.jpg" decoding="async">
               </button>
             </div>
             <div class="p-5 text-center">
@@ -2578,7 +2552,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('catsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Harley-Girl', 'Cat / Kitten (up to 1 year)', 'catsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for Harley-Girl
               </button>
             </div>
@@ -2589,7 +2563,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('moose', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="moose-main-img" src="available cats for adoption/moose-2.jpg" alt="Meet Moose — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="moose-main-img"  alt="Meet Moose — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/moose-2.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="moose-photo-counter">
                 Photo 1 of 4
               </div>
@@ -2599,16 +2573,16 @@
             </div>
             <div class="flex items-center justify-center gap-2.5 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('moose', 0)" id="moose-thumb-0" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available cats for adoption/moose-2.jpg" alt="Moose photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Moose photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/moose-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('moose', 1)" id="moose-thumb-1" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/moose-3.jpg" alt="Moose photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Moose photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/moose-3.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('moose', 2)" id="moose-thumb-2" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/moose-1.jpg" alt="Moose photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Moose photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/moose-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('moose', 3)" id="moose-thumb-3" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/moose-4.jpg" alt="Moose photo 4 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Moose photo 4 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/moose-4.jpg" decoding="async">
               </button>
             </div>
             <div class="p-5 text-center">
@@ -2620,7 +2594,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('catsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Moose', 'Cat / Kitten (up to 1 year)', 'catsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for Moose
               </button>
             </div>
@@ -2631,7 +2605,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('maple', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="maple-main-img" src="available cats for adoption/maple-2.jpg" alt="Meet Maple — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="maple-main-img"  alt="Meet Maple — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/maple-2.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="maple-photo-counter">
                 Photo 1 of 6
               </div>
@@ -2641,22 +2615,22 @@
             </div>
             <div class="flex items-center justify-center gap-2 py-2.5 px-2 bg-slate-100 border-b border-slate-200 flex-wrap">
               <button type="button" onclick="setPetPhoto('maple', 0)" id="maple-thumb-0" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available cats for adoption/maple-2.jpg" alt="Maple photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Maple photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/maple-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('maple', 1)" id="maple-thumb-1" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/maple-3.jpg" alt="Maple photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Maple photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/maple-3.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('maple', 2)" id="maple-thumb-2" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/maple-4.jpg" alt="Maple photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Maple photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/maple-4.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('maple', 3)" id="maple-thumb-3" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/maple-5.jpg" alt="Maple photo 4 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Maple photo 4 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/maple-5.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('maple', 4)" id="maple-thumb-4" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/maple-6.jpg" alt="Maple photo 5 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Maple photo 5 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/maple-6.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('maple', 5)" id="maple-thumb-5" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/maple-1.jpg" alt="Maple photo 6 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Maple photo 6 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/maple-1.jpg" decoding="async">
               </button>
             </div>
             <div class="p-5 text-center">
@@ -2673,7 +2647,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('catsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Maple', 'Cat / Adult', 'catsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for Maple
               </button>
             </div>
@@ -2684,7 +2658,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('pesto', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="pesto-main-img" src="available cats for adoption/pesto-2.jpg" alt="Meet Pesto — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="pesto-main-img"  alt="Meet Pesto — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/pesto-2.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="pesto-photo-counter">
                 Photo 1 of 3
               </div>
@@ -2694,13 +2668,13 @@
             </div>
             <div class="flex items-center justify-center gap-2.5 py-2.5 bg-slate-100 border-b border-slate-200">
               <button type="button" onclick="setPetPhoto('pesto', 0)" id="pesto-thumb-0" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available cats for adoption/pesto-2.jpg" alt="Pesto photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Pesto photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/pesto-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('pesto', 1)" id="pesto-thumb-1" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/pesto-1.jpg" alt="Pesto photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Pesto photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/pesto-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('pesto', 2)" id="pesto-thumb-2" class="w-11 h-11 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/pesto-3.jpg" alt="Pesto photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Pesto photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/pesto-3.jpg" decoding="async">
               </button>
             </div>
             <div class="p-5 text-center">
@@ -2720,7 +2694,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('catsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Pesto', 'Cat / Adult', 'catsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for Pesto
               </button>
             </div>
@@ -2731,7 +2705,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('lexi', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="lexi-main-img" src="available cats for adoption/lexi-2.jpg" alt="Meet Lexi — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="lexi-main-img"  alt="Meet Lexi — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/lexi-2.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="lexi-photo-counter">
                 Photo 1 of 6
               </div>
@@ -2741,22 +2715,22 @@
             </div>
             <div class="flex items-center justify-center gap-2 py-2.5 px-2 bg-slate-100 border-b border-slate-200 flex-wrap">
               <button type="button" onclick="setPetPhoto('lexi', 0)" id="lexi-thumb-0" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available cats for adoption/lexi-2.jpg" alt="Lexi photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Lexi photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/lexi-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('lexi', 1)" id="lexi-thumb-1" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/lexi-1.jpg" alt="Lexi photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Lexi photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/lexi-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('lexi', 2)" id="lexi-thumb-2" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/lexi-3.jpg" alt="Lexi photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Lexi photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/lexi-3.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('lexi', 3)" id="lexi-thumb-3" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/lexi-4.jpg" alt="Lexi photo 4 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Lexi photo 4 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/lexi-4.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('lexi', 4)" id="lexi-thumb-4" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/lexi-5.jpg" alt="Lexi photo 5 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Lexi photo 5 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/lexi-5.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('lexi', 5)" id="lexi-thumb-5" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/lexi-6.jpg" alt="Lexi photo 6 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Lexi photo 6 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/lexi-6.jpg" decoding="async">
               </button>
             </div>
             <div class="p-5 text-center">
@@ -2768,7 +2742,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('catsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Lexi', 'Cat / Adult', 'catsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for Lexi
               </button>
             </div>
@@ -2779,7 +2753,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('shadow', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="shadow-main-img" src="available cats for adoption/shadow-3.jpg" alt="Meet Shadow — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="shadow-main-img"  alt="Meet Shadow — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/shadow-3.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="shadow-photo-counter">
                 Photo 1 of 5
               </div>
@@ -2789,19 +2763,19 @@
             </div>
             <div class="flex items-center justify-center gap-2 py-2.5 px-2 bg-slate-100 border-b border-slate-200 flex-wrap">
               <button type="button" onclick="setPetPhoto('shadow', 0)" id="shadow-thumb-0" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available cats for adoption/shadow-3.jpg" alt="Shadow photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Shadow photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/shadow-3.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('shadow', 1)" id="shadow-thumb-1" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/shadow-5.jpg" alt="Shadow photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Shadow photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/shadow-5.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('shadow', 2)" id="shadow-thumb-2" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/shadow-1.jpg" alt="Shadow photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Shadow photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/shadow-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('shadow', 3)" id="shadow-thumb-3" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/shadow-2.jpg" alt="Shadow photo 4 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Shadow photo 4 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/shadow-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('shadow', 4)" id="shadow-thumb-4" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/shadow-4.jpg" alt="Shadow photo 5 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Shadow photo 5 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/shadow-4.jpg" decoding="async">
               </button>
             </div>
             <div class="p-5 text-center">
@@ -2813,7 +2787,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('catsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Shadow', 'Cat / Adult', 'catsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for Shadow
               </button>
             </div>
@@ -2824,7 +2798,7 @@
         <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
             <div onclick="switchPetPhoto('pixi', 1)" class="relative aspect-[4/5] w-full overflow-hidden bg-slate-200 cursor-pointer" title="Click or tap photo to view next picture">
-              <img id="pixi-main-img" src="available cats for adoption/pixi-1.jpg" alt="Meet Pixie — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" />
+              <img id="pixi-main-img"  alt="Meet Pixie — Photo 1" class="w-full h-full object-cover object-center transition-all duration-300" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/pixi-1.jpg" decoding="async">
               <div class="absolute top-3 left-3 bg-slate-900/75 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-bold text-white shadow-sm" id="pixi-photo-counter">
                 Photo 1 of 6
               </div>
@@ -2834,22 +2808,22 @@
             </div>
             <div class="flex items-center justify-center gap-2 py-2.5 px-2 bg-slate-100 border-b border-slate-200 flex-wrap">
               <button type="button" onclick="setPetPhoto('pixi', 0)" id="pixi-thumb-0" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-dareTeal-500 ring-2 ring-dareTeal-300 transition-all cursor-pointer">
-                <img src="available cats for adoption/pixi-1.jpg" alt="Pixie photo 1 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Pixie photo 1 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/pixi-1.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('pixi', 1)" id="pixi-thumb-1" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/pixi-2.jpg" alt="Pixie photo 2 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Pixie photo 2 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/pixi-2.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('pixi', 2)" id="pixi-thumb-2" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/pixi-3.jpg" alt="Pixie photo 3 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Pixie photo 3 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/pixi-3.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('pixi', 3)" id="pixi-thumb-3" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/pixi-4.jpg" alt="Pixie photo 4 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Pixie photo 4 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/pixi-4.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('pixi', 4)" id="pixi-thumb-4" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/pixi-5.jpg" alt="Pixie photo 5 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Pixie photo 5 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/pixi-5.jpg" decoding="async">
               </button>
               <button type="button" onclick="setPetPhoto('pixi', 5)" id="pixi-thumb-5" class="w-10 h-10 rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 transition-all cursor-pointer">
-                <img src="available cats for adoption/pixi-6.jpg" alt="Pixie photo 6 thumbnail" class="w-full h-full object-cover" />
+                <img  alt="Pixie photo 6 thumbnail" class="w-full h-full object-cover" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="available cats for adoption/pixi-6.jpg" decoding="async">
               </button>
             </div>
             <div class="p-5 text-center">
@@ -2869,7 +2843,7 @@
           </div>
           <div class="px-5 pb-5">
             <div class="flex items-center gap-2 pt-3 border-t border-slate-200">
-              <button onclick="closeModal('catsModal'); openModal('adoptModal');" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
+              <button onclick="openAdoptForPet('Pixie', 'Cat / Adult', 'catsModal')" class="flex-1 py-3 px-4 rounded-xl bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold text-xs uppercase tracking-wide transition-colors cursor-pointer">
                 Apply to See if You're a Good Match for Pixie
               </button>
             </div>
@@ -2893,12 +2867,12 @@
   <!-- ================================================================= -->
   <!-- MODAL 11: ADOPTION PROCESS (PAGE 5 VERBATIM)                      -->
   <!-- ================================================================= -->
-  <div id="adoptionProcessModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="adoptionProcessModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8">
       
       <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
         <div class="flex items-center gap-3">
-          <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=160&q=80" alt="Adoption Process" class="w-11 h-11 rounded-full object-cover border-2 border-teal-200 shadow-sm flex-shrink-0" />
+          <img  alt="Adoption Process" class="w-11 h-11 rounded-full object-cover border-2 border-teal-200 shadow-sm flex-shrink-0" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=160&q=80" decoding="async">
           <div>
             <h3 class="text-xl sm:text-2xl font-black text-slate-900">Adoption Process</h3>
             <p class="text-xs text-slate-500">Step-by-Step Guidance for a Happy, Lifelong Match</p>
@@ -2986,12 +2960,12 @@
   <!-- ================================================================= -->
   <!-- MODAL 12: ADOPTION ELIGIBILITY REQUIREMENTS                       -->
   <!-- ================================================================= -->
-  <div id="adoptionRequirementsModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="adoptionRequirementsModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8">
       
       <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
         <div class="flex items-center gap-3">
-          <img src="two-dogs-two-cats.jpg" alt="Adoption Eligibility Requirements" class="w-11 h-11 rounded-full object-cover border-2 border-teal-200 shadow-sm flex-shrink-0" />
+          <img  alt="Adoption Eligibility Requirements" class="w-11 h-11 rounded-full object-cover border-2 border-teal-200 shadow-sm flex-shrink-0" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="two-dogs-two-cats.jpg" decoding="async">
           <div>
             <h3 class="text-xl sm:text-2xl font-black text-slate-900">Adoption Eligibility Requirements</h3>
             <p class="text-xs text-slate-500">Before You Apply — Please Review Our 9 Adoption Requirements</p>
@@ -3204,7 +3178,7 @@
   <!-- ================================================================= -->
   <!-- MODAL 13: DONATE MODAL (TOP DONATE BUTTON POPUP)                  -->
   <!-- ================================================================= -->
-  <div id="donateModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="donateModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8">
 
       <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
@@ -3252,7 +3226,7 @@
   <!-- ================================================================= -->
   <!-- MODAL 14: COMMUNITY OUTREACH                                      -->
   <!-- ================================================================= -->
-  <div id="outreachModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center">
+  <div id="outreachModal" class="fixed inset-0 z-50 hidden overflow-y-auto modal-backdrop p-4 sm:p-6 lg:p-10 flex items-center justify-center" role="dialog" aria-modal="true">
     <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8">
 
       <div class="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
@@ -3264,7 +3238,7 @@
       </div>
 
       <div class="mb-6 rounded-3xl overflow-hidden border border-slate-200 bg-slate-100 shadow-sm">
-        <img src="community-outreach.jpg" alt="D.A.R.E. Community Outreach — Helping dogs in need" class="w-full h-80 sm:h-96 object-cover object-center" />
+        <img  alt="D.A.R.E. Community Outreach — Helping dogs in need" class="w-full h-80 sm:h-96 object-cover object-center" / src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="community-outreach.jpg" decoding="async">
       </div>
 
       <div class="p-5 rounded-2xl bg-teal-50/70 border border-teal-200 text-slate-800 text-sm sm:text-base font-medium leading-relaxed mb-6">
@@ -3314,10 +3288,12 @@
           mobileMenu.classList.add('hidden');
           hamburgerIcon?.classList.remove('hidden');
           closeIcon?.classList.add('hidden');
+          mobileMenuButton.setAttribute('aria-expanded', 'false');
         } else {
           mobileMenu.classList.remove('hidden');
           hamburgerIcon?.classList.add('hidden');
           closeIcon?.classList.remove('hidden');
+          mobileMenuButton.setAttribute('aria-expanded', 'true');
         }
       });
     }
@@ -3329,6 +3305,7 @@
           mobileMenu.classList.add('hidden');
           hamburgerIcon?.classList.remove('hidden');
           closeIcon?.classList.add('hidden');
+          mobileMenuButton?.setAttribute('aria-expanded', 'false');
         }
       });
     });
@@ -3387,12 +3364,56 @@
       'outreachModal'
     ];
 
-    // --- Modal Management ---
+    // --- Modal Management (Lazy Image Hydration, Scroll-Top Hide & Focus Trap) ---
+    let lastFocusedElement = null;
+
+    function getOpenModal() {
+      for (const id of allModalIds) {
+        const modal = document.getElementById(id);
+        if (modal && !modal.classList.contains('hidden')) return modal;
+      }
+      return null;
+    }
+
+    function updateScrollTopBtnVisibility() {
+      const btn = document.getElementById('scrollTopBtn');
+      if (!btn) return;
+      if (getOpenModal() || window.scrollY <= 300) {
+        btn.style.opacity = '0';
+        btn.style.pointerEvents = 'none';
+        btn.style.transform = 'translateY(16px)';
+      } else {
+        btn.style.opacity = '1';
+        btn.style.pointerEvents = 'auto';
+        btn.style.transform = 'translateY(0)';
+      }
+    }
+
+    function hydrateModalImages(modal) {
+      if (!modal) return;
+      modal.querySelectorAll('img[data-src]').forEach(img => {
+        img.src = img.getAttribute('data-src');
+        img.removeAttribute('data-src');
+      });
+    }
+
     function openModal(modalId) {
       const modal = document.getElementById(modalId);
-      if (modal) {
-        modal.classList.remove('hidden');
-        document.body.classList.add('overflow-hidden');
+      if (!modal) return;
+      if (!getOpenModal()) {
+        lastFocusedElement = document.activeElement;
+      }
+      hydrateModalImages(modal);
+      modal.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+      updateScrollTopBtnVisibility();
+      if (modalId === 'adoptModal') {
+        syncApplicationMode();
+        syncFirstTimeOwnerMode();
+      }
+      const focusable = modal.querySelector('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+      if (focusable && typeof focusable.focus === 'function') {
+        setTimeout(() => focusable.focus({ preventScroll: true }), 0);
       }
     }
 
@@ -3400,9 +3421,76 @@
       const modal = document.getElementById(modalId);
       if (modal) {
         modal.classList.add('hidden');
+      }
+      if (!getOpenModal()) {
         document.body.classList.remove('overflow-hidden');
+        updateScrollTopBtnVisibility();
+        if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+          lastFocusedElement.focus({ preventScroll: true });
+        }
+        lastFocusedElement = null;
       }
     }
+
+    // --- Application Pre-fill & Smart Mode Helpers ---
+    function syncApplicationMode() {
+      const reason = document.getElementById('adopt_reason');
+      const feeWrap = document.getElementById('adopt_fee_cert_wrap');
+      const feeCheckbox = document.getElementById('adopt_fee_cert_checkbox');
+      const isFoster = reason && reason.value === 'Fostering a Pet';
+      if (feeWrap && feeCheckbox) {
+        if (isFoster) {
+          feeWrap.classList.add('hidden');
+          feeCheckbox.required = false;
+          feeCheckbox.checked = false;
+        } else {
+          feeWrap.classList.remove('hidden');
+          feeCheckbox.required = true;
+        }
+      }
+    }
+
+    function syncFirstTimeOwnerMode() {
+      const spayedSelect = document.getElementById('adopt_pets_spayed_neutered');
+      const isFirstTime = spayedSelect && spayedSelect.value === 'First-Time Owner';
+      ['adopt_vet_clinic', 'adopt_vet_phone', 'adopt_vet_account', 'adopt_hw_brand'].forEach(name => {
+        const el = document.querySelector(`#adoptForm [name="${name}"]`);
+        if (el) el.required = !isFirstTime;
+      });
+    }
+
+    function openAdoptForPet(petName, petType, fromModalId) {
+      if (fromModalId) closeModal(fromModalId);
+      openModal('adoptModal');
+      const petNameInput = document.querySelector('#adoptForm [name="adopt_pet_name"]');
+      const petTypeSelect = document.querySelector('#adoptForm [name="adopt_pet_type"]');
+      const reasonSelect = document.getElementById('adopt_reason');
+      if (petNameInput) petNameInput.value = petName || '';
+      if (petTypeSelect && petType) petTypeSelect.value = petType;
+      if (reasonSelect && reasonSelect.value === 'Fostering a Pet') {
+        reasonSelect.value = 'Family Companion';
+      }
+      syncApplicationMode();
+      syncFirstTimeOwnerMode();
+    }
+
+    function openFosterApplication() {
+      closeModal('fosterModal');
+      openModal('adoptModal');
+      const petNameInput = document.querySelector('#adoptForm [name="adopt_pet_name"]');
+      const petTypeSelect = document.querySelector('#adoptForm [name="adopt_pet_type"]');
+      const reasonSelect = document.getElementById('adopt_reason');
+      if (petNameInput) petNameInput.value = '';
+      if (petTypeSelect) petTypeSelect.value = 'Open to Any';
+      if (reasonSelect) reasonSelect.value = 'Fostering a Pet';
+      syncApplicationMode();
+      syncFirstTimeOwnerMode();
+    }
+
+    document.getElementById('adopt_reason')?.addEventListener('change', syncApplicationMode);
+    document.getElementById('adopt_pets_spayed_neutered')?.addEventListener('change', syncFirstTimeOwnerMode);
+    syncApplicationMode();
+    syncFirstTimeOwnerMode();
 
     // Close modal on click outside container
     window.addEventListener('click', (e) => {
@@ -3414,12 +3502,36 @@
       });
     });
 
-    // Close on Escape key
+    // Close on Escape key & Trap Tab focus inside open modal
     window.addEventListener('keydown', (e) => {
+      const openModalEl = getOpenModal();
+      if (!openModalEl) return;
+
       if (e.key === 'Escape') {
         allModalIds.forEach(id => {
           closeModal(id);
         });
+        return;
+      }
+
+      if (e.key === 'Tab') {
+        const focusables = Array.from(
+          openModalEl.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')
+        ).filter(el => el.offsetParent !== null);
+        if (!focusables.length) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey) {
+          if (document.activeElement === first || !openModalEl.contains(document.activeElement)) {
+            e.preventDefault();
+            last.focus();
+          }
+        } else {
+          if (document.activeElement === last || !openModalEl.contains(document.activeElement)) {
+            e.preventDefault();
+            first.focus();
+          }
+        }
       }
     });
 
@@ -3892,6 +4004,12 @@
       const applicantName = val('adopt_name');
       const applicantEmail = val('adopt_email');
       const petName = val('adopt_pet_name');
+      const isFoster = val('adopt_reason') === 'Fostering a Pet';
+      const isFirstTimeOwner = val('adopt_pets_spayed_neutered') === 'First-Time Owner';
+      const vetClinicVal = val('adopt_vet_clinic') || (isFirstTimeOwner ? 'N/A (First-Time Owner)' : '');
+      const vetPhoneVal = val('adopt_vet_phone') || (isFirstTimeOwner ? 'N/A (First-Time Owner)' : '');
+      const vetAccountVal = val('adopt_vet_account') || (isFirstTimeOwner ? 'N/A (First-Time Owner)' : '');
+      const hwBrandVal = val('adopt_hw_brand') || (isFirstTimeOwner ? 'N/A (First-Time Owner)' : '');
 
       const sections = [
         {
@@ -3966,12 +4084,12 @@
           rows: [
             ['Current Pets in Home', val('adopt_current_pets') || 'None listed'],
             ['Pets Owned in Past 15 Years', val('adopt_past_pets')],
-            ['Primary Vet Clinic Name', val('adopt_vet_clinic')],
-            ['Vet Clinic Phone Number', val('adopt_vet_phone')],
+            ['Primary Vet Clinic Name', vetClinicVal],
+            ['Vet Clinic Phone Number', vetPhoneVal],
             ['Years with This Clinic', val('adopt_vet_years') || 'Not provided'],
-            ['Account Holder Name on Vet File', val('adopt_vet_account')],
+            ['Account Holder Name on Vet File', vetAccountVal],
             ['All Pets Spayed/Neutered', withOther('adopt_pets_spayed_neutered', 'adopt_pets_spayed_explain')],
-            ['Heartworm Prevention Brand', val('adopt_hw_brand')],
+            ['Heartworm Prevention Brand', hwBrandVal],
             ['Flea & Tick Prevention Brand', val('adopt_flea_brand') || 'Not provided'],
             ['Ever Surrendered / Rehomed / Given Away a Pet', val('adopt_surrender_history')]
           ]
@@ -3979,7 +4097,7 @@
         {
           title: 'SECTION 6: CERTIFICATIONS & DIGITAL SIGNATURE',
           rows: [
-            ['All Required Certifications Checked', 'Yes (Age 25+, Vet/Landlord Auth, 2-Week Trial & $100 Fee, Truthfulness)'],
+            ['All Required Certifications Checked', isFoster ? 'Yes (Foster Application — Age 25+, Vet/Landlord Auth, Truthfulness; $100 Adoption Fee N/A)' : 'Yes (Age 25+, Vet/Landlord Auth, 2-Week Trial & $100 Fee, Truthfulness)'],
             ['Digital Signature (Full Legal Name)', val('adopt_signature')],
             ['Signature Date', val('adopt_signature_date')]
           ]
@@ -4033,7 +4151,7 @@
         feedback.innerHTML = `
           <p class="text-sm font-black text-dareTeal-800">✓ Thank you, ${escapeHtml(applicantName)}! Your Adoption Application Has Been Sent!</p>
           <p>Your completed application was delivered directly to D.A.R.E. Animal Rescue at <strong>dareadoptions@gmail.com</strong>.</p>
-          <p class="text-slate-700"><strong>Next Step Reminder:</strong> Please call your veterinary clinic (<strong>${escapeHtml(val('adopt_vet_clinic'))}</strong>) today to authorize release of your veterinary records to <strong>D.A.R.E. Animal Rescue</strong> so your application review can begin.</p>
+          ${vetClinicVal && !isFirstTimeOwner ? `<p class="text-slate-700"><strong>Next Step Reminder:</strong> Please call your veterinary clinic (<strong>${escapeHtml(vetClinicVal)}</strong>) today to authorize release of your veterinary records to <strong>D.A.R.E. Animal Rescue</strong> so your application review can begin.</p>` : ''}
           <div class="flex flex-wrap items-center justify-center gap-2 pt-1 no-print">
             <button type="button" onclick="window.print()" class="px-4 py-2 rounded-full bg-dareTeal-500 hover:bg-dareTeal-600 text-white font-bold uppercase tracking-wider cursor-pointer">
               Print / Save PDF Copy
@@ -4186,16 +4304,9 @@
   <script>
     // Scroll-to-top: runs after button is in DOM
     (function () {
-      var btn = document.getElementById('scrollTopBtn');
       window.addEventListener('scroll', function () {
-        if (window.scrollY > 300) {
-          btn.style.opacity = '1';
-          btn.style.pointerEvents = 'auto';
-          btn.style.transform = 'translateY(0)';
-        } else {
-          btn.style.opacity = '0';
-          btn.style.pointerEvents = 'none';
-          btn.style.transform = 'translateY(16px)';
+        if (typeof updateScrollTopBtnVisibility === 'function') {
+          updateScrollTopBtnVisibility();
         }
       }, { passive: true });
     })();
