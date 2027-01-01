@@ -1136,17 +1136,31 @@
                 <label for="adopt_phone" class="block font-semibold text-slate-700 mb-1">Phone Number *</label>
                 <input id="adopt_phone" type="tel" name="adopt_phone" autocomplete="tel" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="(229) 000-0000" />
               </div>
-              <div class="lg:col-span-2">
+              <div class="sm:col-span-2 lg:col-span-3">
                 <label for="adopt_email" class="block font-semibold text-slate-700 mb-1">Email Address *</label>
                 <input id="adopt_email" type="email" name="adopt_email" autocomplete="email" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="jane@example.com" />
               </div>
-              <div>
-                <label for="adopt_residence_duration" class="block font-semibold text-slate-700 mb-1">How Long at Current Address *</label>
-                <input id="adopt_residence_duration" type="text" name="adopt_residence_duration" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 3 years, 6 months" />
-              </div>
               <div class="sm:col-span-2 lg:col-span-3">
-                <label for="adopt_address" class="block font-semibold text-slate-700 mb-1">Physical Residential Address *</label>
-                <input id="adopt_address" type="text" name="adopt_address" autocomplete="street-address" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Street Address, City, State, Zip" />
+                <label for="adopt_street" class="block font-semibold text-slate-700 mb-1">Street Address *</label>
+                <input id="adopt_street" type="text" name="adopt_street" autocomplete="street-address" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 123 Main St, Apt 4B" />
+              </div>
+              <div class="sm:col-span-2 lg:col-span-3 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label for="adopt_city" class="block font-semibold text-slate-700 mb-1">City *</label>
+                  <input id="adopt_city" type="text" name="adopt_city" autocomplete="address-level2" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. Valdosta" />
+                </div>
+                <div>
+                  <label for="adopt_state" class="block font-semibold text-slate-700 mb-1">State *</label>
+                  <input id="adopt_state" type="text" name="adopt_state" autocomplete="address-level1" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. GA" />
+                </div>
+                <div>
+                  <label for="adopt_zip" class="block font-semibold text-slate-700 mb-1">ZIP Code *</label>
+                  <input id="adopt_zip" type="text" name="adopt_zip" autocomplete="postal-code" inputmode="numeric" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 31601" />
+                </div>
+              </div>
+              <div>
+                <label for="adopt_time_at_residence" class="block font-semibold text-slate-700 mb-1">How Long Have You Lived Here? *</label>
+                <input id="adopt_time_at_residence" type="text" name="adopt_time_at_residence" autocomplete="nope" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 3 years, 6 months" />
               </div>
               <div>
                 <label for="adopt_household_type" class="block font-semibold text-slate-700 mb-1">Living Situation *</label>
@@ -1165,6 +1179,10 @@
               <div>
                 <label for="adopt_adults_count" class="block font-semibold text-slate-700 mb-1">Number of Adults in Home *</label>
                 <input id="adopt_adults_count" type="text" name="adopt_adults_count" autocomplete="off" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 2 adults" />
+              </div>
+              <div class="sm:col-span-2 lg:col-span-3">
+                <label for="adopt_adults_names_ages" class="block font-semibold text-slate-700 mb-1">Names &amp; Ages of All Adults in Home (18+) *</label>
+                <textarea id="adopt_adults_names_ages" name="adopt_adults_names_ages" rows="2" autocomplete="off" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="List all adults 18+ living in the home, including yourself (e.g. Jane Doe - 34, John Doe - 36, Alex Doe - 18)"></textarea>
               </div>
               <div>
                 <label for="adopt_children" class="block font-semibold text-slate-700 mb-1">Children in Home &amp; Ages (if any)</label>
@@ -1209,49 +1227,69 @@
               3. Housing, Living Environment &amp; Daily Care
             </h4>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <div>
-                <label for="adopt_home_type" class="block font-semibold text-slate-700 mb-1">Housing Type *</label>
-                <select name="adopt_home_type" id="adopt_home_type" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
-                  <option value="Single Family House">Single Family House</option>
-                  <option value="Townhouse / Condo">Townhouse / Condo</option>
-                  <option value="Apartment">Apartment</option>
-                  <option value="Mobile Home">Mobile Home</option>
-                  <option value="Other">Other</option>
-                </select>
-                <div id="adopt_home_type_other_wrap" class="mt-2">
-                  <label for="adopt_home_type_other" class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input id="adopt_home_type_other" type="text" name="adopt_home_type_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+              <div class="sm:col-span-3 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="adopt_home_type" class="block font-semibold text-slate-700 mb-1">Housing Type *</label>
+                  <select name="adopt_home_type" id="adopt_home_type" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                    <option value="Single Family House">Single Family House</option>
+                    <option value="Townhouse / Condo">Townhouse / Condo</option>
+                    <option value="Apartment">Apartment</option>
+                    <option value="Mobile Home">Mobile Home</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <div id="adopt_home_type_other_wrap" class="mt-2">
+                    <label for="adopt_home_type_other" class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
+                    <input id="adopt_home_type_other" type="text" name="adopt_home_type_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  </div>
+                </div>
+                <div>
+                  <label for="adopt_own_rent" class="block font-semibold text-slate-700 mb-1">Own or Rent? *</label>
+                  <select name="adopt_own_rent" id="adopt_own_rent" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                    <option value="" disabled selected>-- Select Own or Rent --</option>
+                    <option value="Own">Own Home</option>
+                    <option value="Rent">Rent</option>
+                    <option value="Live with Parents / Family">Live with Parents / Family</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <div id="adopt_own_rent_other_wrap" class="mt-2">
+                    <label for="adopt_own_rent_other" class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
+                    <input id="adopt_own_rent_other" type="text" name="adopt_own_rent_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+                  </div>
                 </div>
               </div>
-              <div>
-                <label for="adopt_own_rent" class="block font-semibold text-slate-700 mb-1">Own or Rent? *</label>
-                <select name="adopt_own_rent" id="adopt_own_rent" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
-                  <option value="Own">Own Home</option>
-                  <option value="Rent">Rent</option>
-                  <option value="Live with Parents / Family">Live with Parents / Family</option>
-                  <option value="Other">Other</option>
-                </select>
-                <div id="adopt_own_rent_other_wrap" class="mt-2">
-                  <label for="adopt_own_rent_other" class="block text-xs font-semibold text-slate-600 mb-1">If you checked "other," please explain:</label>
-                  <input id="adopt_own_rent_other" type="text" name="adopt_own_rent_other" autocomplete="off" class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="If you checked &quot;other,&quot; please explain..." />
+              <div class="sm:col-span-3 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label for="adopt_landlord_name" class="block font-semibold text-slate-700 mb-1">Landlord Name <span class="landlord-req-indicator">(If Renting)</span></label>
+                  <input id="adopt_landlord_name" type="text" name="adopt_landlord_name" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Landlord or property manager's name" />
+                </div>
+                <div>
+                  <label for="adopt_landlord_phone" class="block font-semibold text-slate-700 mb-1">Landlord Phone Number <span class="landlord-req-indicator">(If Renting)</span></label>
+                  <input id="adopt_landlord_phone" type="tel" name="adopt_landlord_phone" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="(229) 000-0000" />
+                </div>
+                <div>
+                  <label for="adopt_landlord_call_ok" class="block font-semibold text-slate-700 mb-1">May We Call Your Landlord to Check the Pet Policy? <span class="landlord-req-indicator">(If Renting)</span></label>
+                  <select id="adopt_landlord_call_ok" name="adopt_landlord_call_ok" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                    <option value="">-- Select --</option>
+                    <option value="Yes">Yes</option>
+                    <option value="No">No</option>
+                    <option value="N/A (Not Renting)">N/A (Not Renting)</option>
+                  </select>
                 </div>
               </div>
-              <div class="sm:col-span-2">
-                <label for="adopt_landlord" class="block font-semibold text-slate-700 mb-1">Landlord Name, Phone &amp; Pet Policy (If Renting)</label>
-                <input id="adopt_landlord" type="text" name="adopt_landlord" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Landlord name, phone, deposit status &amp; any breed/weight limits" />
-              </div>
-              <div>
-                <label for="adopt_fence_status" class="block font-semibold text-slate-700 mb-1">Yard Fence Status</label>
-                <select id="adopt_fence_status" name="adopt_fence_status" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
-                  <option value="Fully Fenced Yard">Fully Fenced Yard</option>
-                  <option value="Partially Fenced Yard">Partially Fenced Yard</option>
-                  <option value="No Fence / Leash Walk Only">No Fence (Leash Walk Only)</option>
-                  <option value="N/A (Cat Only)">Not Applicable (Cat Only)</option>
-                </select>
-              </div>
-              <div>
-                <label for="adopt_fence" class="block font-semibold text-slate-700 mb-1">Fence Type &amp; Height (if fenced)</label>
-                <input id="adopt_fence" type="text" name="adopt_fence" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 6ft Privacy Wood, Chain link" />
+              <div class="sm:col-span-3 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="adopt_fence_status" class="block font-semibold text-slate-700 mb-1">Yard Fence Status</label>
+                  <select id="adopt_fence_status" name="adopt_fence_status" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                    <option value="Fully Fenced Yard">Fully Fenced Yard</option>
+                    <option value="Partially Fenced Yard">Partially Fenced Yard</option>
+                    <option value="No Fence / Leash Walk Only">No Fence (Leash Walk Only)</option>
+                    <option value="N/A (Cat Only)">Not Applicable (Cat Only)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="adopt_fence" class="block font-semibold text-slate-700 mb-1">Fence Type &amp; Height (if fenced)</label>
+                  <input id="adopt_fence" type="text" name="adopt_fence" autocomplete="off" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="e.g. 6ft Privacy Wood, Chain link" />
+                </div>
               </div>
               <div class="sm:col-span-3 p-3.5 rounded-xl bg-teal-50 border border-teal-200 text-teal-950 text-xs leading-relaxed">
                 <strong>Fencing &amp; Living Note:</strong> For pet safety, D.A.R.E. does not place dogs in homes utilizing electric, underground, or invisible shock fencing. All pets are companion family members and must live inside the home. Most dogs will require a fenced-in yard for their safety. Although dogs are required to be house pets, they still need plenty of outside time for potty, play &amp; exercise.
@@ -1295,11 +1333,16 @@
                 <div>
                   <label for="adopt_cat_indoor_declaw" class="block font-semibold text-slate-700 mb-1">For Cat Applicants: Strictly Indoor &amp; Declaw Policy</label>
                   <select id="adopt_cat_indoor_declaw" name="adopt_cat_indoor_declaw" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none">
+                    <option value="" selected>-- Select (if adopting a cat) --</option>
                     <option value="Strictly Indoors / Will NOT Declaw">Strictly Indoors • Will NOT Declaw (D.A.R.E. Standard)</option>
                     <option value="Indoor/Outdoor">Indoor / Outdoor</option>
                     <option value="Not Applicable (Adopting Dog)">Not Applicable (Adopting Dog)</option>
                   </select>
                 </div>
+              </div>
+              <div class="sm:col-span-3">
+                <label for="adopt_discipline_plan" class="block font-semibold text-slate-700 mb-1">How would you handle or discipline a pet if it did something you didn't like, was destructive, or had an accident (peed or pooped) in the house? *</label>
+                <textarea id="adopt_discipline_plan" name="adopt_discipline_plan" rows="3" autocomplete="off" required class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-dareTeal-500 focus:outline-none" placeholder="Please explain how you would respond to unwanted behavior, destructiveness, or house accidents..."></textarea>
               </div>
             </div>
           </div>
@@ -3036,7 +3079,7 @@
             </div>
             <ul class="space-y-1.5 text-xs text-slate-600 leading-relaxed">
               <li>• <strong>Homeowners:</strong> We must verify ownership. Verification may include deeds, property tax records, etc.</li>
-              <li>• <strong>Renters:</strong> Written or direct verbal landlord verification is required confirming pet permission, breed/weight limits, and pet deposit compliance.</li>
+              <li>• <strong>Renters:</strong> Direct phone verification with your landlord is required to confirm pet permission, breed/weight limits, and pet deposit compliance.</li>
               <li>• <strong>Safe Living Space:</strong> A home visit (in-person or virtual video walkthrough) is required prior to placement.</li>
             </ul>
           </div>
@@ -3410,6 +3453,7 @@
       if (modalId === 'adoptModal') {
         syncApplicationMode();
         syncFirstTimeOwnerMode();
+        syncRentMode();
       }
       const focusable = modal.querySelector('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
       if (focusable && typeof focusable.focus === 'function') {
@@ -3459,6 +3503,26 @@
       });
     }
 
+    function syncRentMode() {
+      const ownRentSelect = document.getElementById('adopt_own_rent');
+      const isRenting = ownRentSelect && ownRentSelect.value === 'Rent';
+      ['adopt_landlord_name', 'adopt_landlord_phone', 'adopt_landlord_call_ok'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.required = isRenting;
+      });
+      const callSelect = document.getElementById('adopt_landlord_call_ok');
+      if (callSelect) {
+        const naOption = Array.from(callSelect.options).find(opt => opt.value === 'N/A (Not Renting)');
+        if (naOption) naOption.disabled = isRenting;
+        if (isRenting && callSelect.value === 'N/A (Not Renting)') {
+          callSelect.value = '';
+        }
+      }
+      document.querySelectorAll('#adoptForm .landlord-req-indicator').forEach(span => {
+        span.textContent = isRenting ? '*' : '(If Renting)';
+      });
+    }
+
     function openAdoptForPet(petName, petType, fromModalId) {
       if (fromModalId) closeModal(fromModalId);
       openModal('adoptModal');
@@ -3472,6 +3536,7 @@
       }
       syncApplicationMode();
       syncFirstTimeOwnerMode();
+      syncRentMode();
     }
 
     function openFosterApplication() {
@@ -3485,12 +3550,15 @@
       if (reasonSelect) reasonSelect.value = 'Fostering a Pet';
       syncApplicationMode();
       syncFirstTimeOwnerMode();
+      syncRentMode();
     }
 
     document.getElementById('adopt_reason')?.addEventListener('change', syncApplicationMode);
     document.getElementById('adopt_pets_spayed_neutered')?.addEventListener('change', syncFirstTimeOwnerMode);
+    document.getElementById('adopt_own_rent')?.addEventListener('change', syncRentMode);
     syncApplicationMode();
     syncFirstTimeOwnerMode();
+    syncRentMode();
 
     // Close modal on click outside container
     window.addEventListener('click', (e) => {
@@ -4010,6 +4078,16 @@
       const vetPhoneVal = val('adopt_vet_phone') || (isFirstTimeOwner ? 'N/A (First-Time Owner)' : '');
       const vetAccountVal = val('adopt_vet_account') || (isFirstTimeOwner ? 'N/A (First-Time Owner)' : '');
       const hwBrandVal = val('adopt_hw_brand') || (isFirstTimeOwner ? 'N/A (First-Time Owner)' : '');
+      const streetVal = val('adopt_street');
+      const cityVal = val('adopt_city');
+      const stateVal = val('adopt_state');
+      const zipVal = val('adopt_zip');
+      const cityStateZip = [cityVal, [stateVal, zipVal].filter(Boolean).join(' ')].filter(Boolean).join(', ');
+      const fullAddressVal = [streetVal, cityStateZip].filter(Boolean).join(', ');
+      const isRenting = val('adopt_own_rent') === 'Rent';
+      const landlordNameVal = val('adopt_landlord_name');
+      const landlordPhoneVal = val('adopt_landlord_phone');
+      const landlordCallOkVal = val('adopt_landlord_call_ok');
 
       const sections = [
         {
@@ -4029,10 +4107,11 @@
             ['Date of Birth & Age', val('adopt_age_dob')],
             ['Phone Number', val('adopt_phone')],
             ['Email', applicantEmail],
-            ['Time at Current Address', val('adopt_residence_duration')],
-            ['Physical Residential Address', val('adopt_address')],
+            ['Physical Residential Address', fullAddressVal],
+            ['Time at Current Residence', val('adopt_time_at_residence')],
             ['Living Situation', withOther('adopt_household_type', 'adopt_household_type_other')],
             ['Number of Adults in Home', val('adopt_adults_count')],
+            ['Names & Ages of All Adults in Home (18+)', val('adopt_adults_names_ages')],
             ['Children in Home & Ages', val('adopt_children') || 'None listed'],
             ['Pet Allergies in Household', val('adopt_allergies')],
             ['Household in Full Agreement', val('adopt_household_agreement')],
@@ -4045,7 +4124,9 @@
           rows: [
             ['Housing Type', withOther('adopt_home_type', 'adopt_home_type_other')],
             ['Own or Rent', withOther('adopt_own_rent', 'adopt_own_rent_other')],
-            ...(val('adopt_landlord') ? [['Landlord Name, Phone & Pet Policy', val('adopt_landlord')]] : []),
+            ...(isRenting || landlordNameVal ? [['Landlord Name', landlordNameVal || 'Not provided']] : []),
+            ...(isRenting || landlordPhoneVal ? [['Landlord Phone Number', landlordPhoneVal || 'Not provided']] : []),
+            ...(isRenting || (landlordCallOkVal && landlordCallOkVal !== 'N/A (Not Renting)') ? [['May We Call Your Landlord to Check the Pet Policy?', landlordCallOkVal || 'Not provided']] : []),
             ['Yard Fence Status', val('adopt_fence_status')],
             ...(val('adopt_fence') ? [['Fence Type & Height', val('adopt_fence')]] : []),
             ['Hours Pet Alone Daily', val('adopt_hours_alone')],
@@ -4054,7 +4135,8 @@
             ['Daily Quality Time & Exercise Commitment', val('adopt_quality_time') || 'Not provided'],
             ['Plan if Moving to Pet-Restricted Housing', val('adopt_move_plan') || 'Not provided'],
             ['For Dogs: Daily Exercise Routine', val('adopt_dog_exercise_plan') || 'Not provided'],
-            ['For Cats: Strictly Indoor & Declaw Policy', val('adopt_cat_indoor_declaw')]
+            ['For Cats: Strictly Indoor & Declaw Policy', val('adopt_cat_indoor_declaw') || 'Not applicable / Not selected'],
+            ['How You Would Handle or Discipline for Unwanted Behavior, Destructiveness, or House Accidents', val('adopt_discipline_plan')]
           ]
         },
         {
